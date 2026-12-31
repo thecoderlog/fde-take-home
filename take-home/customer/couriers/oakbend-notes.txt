@@ -1,0 +1,15 @@
+OAKBEND COURIERS - weekly drop-off file
+
+One line per hand-over scan.
+
+Order      your order number
+Driver     our driver
+Delivered  when the driver took the photo
+Photo      the photo's id
+
+- Times are local (Chicago).
+- If the phone has no signal at the door, the app sends the same scan again later. You'll see the order twice then, with the same photo id.
+- If a driver forgets to scan, Delivered is empty.
+- Files go out Monday morning for the week before.
+
+Questions: call the depot, ask for Lou.

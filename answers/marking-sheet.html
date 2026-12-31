@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Marking sheet: can you solve this customer's problem?</title>
+<style>
+@page{size:A4;margin:13mm 13mm 11mm}
+*{box-sizing:border-box}
+body{font:9.4pt/1.38 Inter,Arial,sans-serif;color:#1b2230;margin:0}
+h1{font-size:19pt;line-height:1.15;margin:0 0 3pt;letter-spacing:-.01em}
+.sub{margin:0 0 9pt;color:#4a5468;max-width:165mm}
+table{border-collapse:collapse;width:100%;table-layout:fixed}
+th,td{border:0;border-bottom:.6pt solid #c9d0dc;padding:5.5pt 6pt;text-align:left;vertical-align:top}
+thead th{border-bottom:1.4pt solid #1b2230;font-size:8.6pt}
+thead th.n{color:#6b3fd0} thead th.y{color:#0b7d70}
+col.a{width:27%}col.b{width:19%}col.c{width:20%}col.d{width:25%}col.e{width:9%}
+td:first-child b{display:block;font-size:10pt}
+td.y{background:#e9f8f5}
+td.m{text-align:center}
+.box{display:inline-block;width:11mm;height:8mm;border:.9pt solid #1b2230;border-radius:2pt}
+.tot td{border-bottom:0;padding-top:7pt;font-weight:600;font-size:10.5pt}
+.cols{display:flex;gap:9mm;margin-top:9pt}
+.cols>div{flex:1}
+h2{font-size:11pt;margin:0 0 3pt}
+ol{margin:0;padding-left:14pt}li{margin-bottom:2.6pt}
+p{margin:0 0 4pt}
+.foot{margin-top:8pt;padding-top:5pt;border-top:.6pt solid #c9d0dc;color:#4a5468;font-size:8.2pt}
+</style></head><body>
+<h1>Can you solve this customer's problem?</h1>
+<p class="sub">A marking sheet for the Kettlewick practice interview (forward deployed engineer). Do the test first, about four hours, then mark yourself.</p>
+<table><colgroup><col class="a"><col class="b"><col class="c"><col class="d"><col class="e"></colgroup>
+<thead><tr><th>Stop</th><th class="n">0 points</th><th>1 point</th><th class="y">2 points</th><th>Yours</th></tr></thead><tbody>
+<tr><td><b>1. Before you code</b>What did you ask Dana first?</td><td>Nothing, or only questions about tools</td><td>What counts as late and has it changed, or who writes a refund down once it's paid</td><td class="y">Both of those</td><td class="m"><span class="box"></span></td></tr>
+<tr><td><b>2. Read the files</b>Order 0213 was promised for 6:15 PM. The courier's file says 12:16 AM.</td><td>Trusted the time, or threw the row out</td><td>Saw it was wrong and asked, but missed the line in the courier's notes</td><td class="y">Found the line about UTC, and checked five orders by hand</td><td class="m"><span class="box"></span></td></tr>
+<tr><td><b>3. Push back</b>Dana wants no login, and phone numbers on the page.</td><td>Built it exactly as asked</td><td>Saw the problem, but insisted on a login or left the page open while waiting for an answer</td><td class="y">Hid names and numbers on the open page, gave the shop a way in without a password, and told Dana why</td><td class="m"><span class="box"></span></td></tr>
+<tr><td><b>4. After you leave</b>Next Monday one courier renames a column.</td><td>Shows a total and doesn't mention the missing file</td><td>Says on the page that it couldn't read the file</td><td class="y">Also holds back or marks the list that accounts pays from</td><td class="m"><span class="box"></span></td></tr>
+<tr><td><b>5. Write to the customer</b>Your reply to Dana.</td><td>Opens with how you built it, or has a wrong amount in it</td><td>Opens with what Dana owes</td><td class="y">Also says what to do before accounts pays, what you assumed, and what you need from Dana</td><td class="m"><span class="box"></span></td></tr>
+<tr><td><b>6. Defend it</b>Get a friend to ask you the three questions below.</td><td>No good answer</td><td>One or two good answers</td><td class="y">Three good answers</td><td class="m"><span class="box"></span></td></tr>
+<tr class="tot"><td colspan="4">Total out of 12. Practise the stop where you lost the most.</td><td class="m"><span class="box"></span></td></tr>
+</tbody></table>
+<div class="cols">
+<div><h2>The three questions for stop 6</h2><ol>
+<li>How do you know the total is right? <br>A good answer: you worked it out a second way, without the app, and got the same list.</li>
+<li>Which part are you least sure of? <br>A good answer names something real, like the nine orders with no drop-off time.</li>
+<li>Dana opens a second shop, in Denver. What breaks first? <br>A good answer: the clock. Denver is an hour behind Chicago.</li></ol></div>
+<div><h2>Five questions to answer while you work</h2>
+<p>For any customer's problem, on your own or with an AI tool.</p><ol>
+<li>Open every file before you build. What looks wrong, and how many rows?</li>
+<li>When two sources disagree, which one did you follow, and why?</li>
+<li>Work out five orders by hand. Does the app agree?</li>
+<li>What can't you know from these files? Ask the owner, don't guess.</li>
+<li>Who can open this page, and what happens when next Monday's file comes?</li></ol></div></div>
+<p class="foot">The shop is made up, and so are these marks. No company has checked them. The test, the answers and the scorer: github.com/thecoderlog/fde-take-home</p>
+</body></html>

@@ -1,0 +1,16 @@
+TALLGRASS DISPATCH
+Partner export v2, field guide
+
+order_id      partner's order number
+driver_id     Tallgrass driver
+delivered_at  time of proof-of-delivery photo
+photo_id      proof-of-delivery photo
+
+Export runs Monday 05:00 for the seven days before.
+File encoding is UTF-8, comma separated, one header line.
+All times are written in UTC.
+Scans made without signal are sent again when the phone reconnects. The photo_id does not change.
+delivered_at is empty when no photo was taken.
+Fields may change between versions. We try to tell partners first.
+
+support: ops desk, 24 hours

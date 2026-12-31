@@ -1,0 +1,9495 @@
+{
+ "names": [
+  "Alma Ahmed",
+  "Alma Calloway",
+  "Alma Delgado",
+  "Alma Fontaine",
+  "Alma Kowalski",
+  "Alma Reyes",
+  "Alma Rowe",
+  "Amir Nwosu",
+  "Amir Obrien",
+  "Amir Rao",
+  "Anita Abbott",
+  "Anita Dalton",
+  "Anita Ellis",
+  "Anita Jacobs",
+  "Anita Khan",
+  "Anita Nolan",
+  "Anita Silva",
+  "Anita Vance",
+  "Ben Dorsey",
+  "Ben Farrell",
+  "Ben Lang",
+  "Ben Lozano",
+  "Ben Vance",
+  "Ben Walsh",
+  "Bianca Lozano",
+  "Bianca Nwosu",
+  "Bianca Pruitt",
+  "Bianca Rivas",
+  "Bianca Sloan",
+  "Bianca Vance",
+  "Bianca Vega",
+  "Bianca Webb",
+  "Caleb Acosta",
+  "Caleb Delgado",
+  "Caleb Khan",
+  "Caleb Madden",
+  "Caleb Pace",
+  "Carla Acosta",
+  "Carla Barros",
+  "Carla Haddad",
+  "Carla Kowalski",
+  "Carla Mercer",
+  "Carla Rao",
+  "Carla Zamora",
+  "Cedric Bauer",
+  "Cedric Cruz",
+  "Cedric Kowalski",
+  "Cedric Okafor",
+  "Cedric Reyes",
+  "Cedric Vega",
+  "Cedric Walsh",
+  "Celia Petrov",
+  "Chidi Conrad",
+  "Clara Castillo",
+  "Clara Haddad",
+  "Clara Lang",
+  "Clara Patel",
+  "Clara Pham",
+  "Clara Rowe",
+  "Clara Sandoval",
+  "Clara Shah",
+  "Clara Sloan",
+  "Clara Tate",
+  "Colin Conrad",
+  "Colin Hale",
+  "Colin Ingram",
+  "Colin Khan",
+  "Colin Molina",
+  "Corinne Easton",
+  "Corinne Khan",
+  "Corinne Mercer",
+  "Corinne Obrien",
+  "Daria Acosta",
+  "Daria Doyle",
+  "Daria Sloan",
+  "Deepa Acosta",
+  "Deepa Banks",
+  "Deepa Dalton",
+  "Deepa Ellis",
+  "Deepa Nwosu",
+  "Deepa Rowe",
+  "Derek Abbott",
+  "Derek Jacobs",
+  "Derek Nwosu",
+  "Derek Quigley",
+  "Derek Rao",
+  "Derek Zamora",
+  "Desmond Ahmed",
+  "Desmond Khan",
+  "Desmond Nolan",
+  "Desmond Sandoval",
+  "Dolores Molina",
+  "Edwin Shah",
+  "Edwin Trujillo",
+  "Elena Ellis",
+  "Elena Rao",
+  "Elena Walsh",
+  "Emeka Nwosu",
+  "Emeka Pruitt",
+  "Emeka Silva",
+  "Emeka Sloan",
+  "Emeka Soto",
+  "Emeka Underwood",
+  "Esther Banks",
+  "Farah Banks",
+  "Farah Jacobs",
+  "Farah Lozano",
+  "Farah Mack",
+  "Farah Reyes",
+  "Felix Kaplan",
+  "Felix Larsen",
+  "Gavin Conrad",
+  "Gavin Easton",
+  "Gavin Grady",
+  "Gavin Lang",
+  "Gavin Soto",
+  "Gavin Yates",
+  "Graham Conrad",
+  "Graham Mercer",
+  "Graham Okafor",
+  "Graham Rao",
+  "Greta Hale",
+  "Greta Nash",
+  "Hassan Castillo",
+  "Hassan Cruz",
+  "Hassan Ingram",
+  "Hassan Kowalski",
+  "Hassan Lozano",
+  "Hassan Madden",
+  "Hassan Orozco",
+  "Hazel Doyle",
+  "Hazel Grady",
+  "Hazel Nash",
+  "Hazel Nwosu",
+  "Hazel Reyes",
+  "Hazel Vega",
+  "Hector Dorsey",
+  "Hector Garza",
+  "Hector Hale",
+  "Hector Vance",
+  "Imani Mack",
+  "Imani Mercer",
+  "Imani Nolan",
+  "Imani Obrien",
+  "Ines Easton",
+  "Ines Mehta",
+  "Ines Rowe",
+  "Ines Sandoval",
+  "Ines Silva",
+  "Ines Yates",
+  "Irene Doyle",
+  "Irene Dunn",
+  "Irene Mehta",
+  "Irene Rivas",
+  "Irene Sloan",
+  "Irene Trujillo",
+  "Ivan Banks",
+  "Ivan Okafor",
+  "Ivan Orozco",
+  "Ivan Soto",
+  "Jada Acosta",
+  "Jada Mack",
+  "Jada Nash",
+  "Jada Silva",
+  "Jerome Grady",
+  "Joanna Castillo",
+  "Joanna Chandra",
+  "Joanna Cruz",
+  "Joanna Delgado",
+  "Joanna Dunn",
+  "Joanna Kowalski",
+  "Joanna Madden",
+  "Joanna Sandoval",
+  "Joanna Shah",
+  "Jonah Barros",
+  "Jonah Nash",
+  "Jonah Nwosu",
+  "Jonah Soto",
+  "Kavya Ahmed",
+  "Kavya Boyd",
+  "Kavya Cruz",
+  "Kavya Ibarra",
+  "Kavya Rao",
+  "Kavya Yates",
+  "Keith Castillo",
+  "Keith Dorsey",
+  "Keith Fields",
+  "Keith Hale",
+  "Keith Orozco",
+  "Kiara Delgado",
+  "Kiara Gill",
+  "Kiara Hale",
+  "Kiara Ibarra",
+  "Kiara Keller",
+  "Kiara Lang",
+  "Kiara Shah",
+  "Kiara Underwood",
+  "Lamar Conrad",
+  "Lamar Gill",
+  "Leona Barros",
+  "Leona Castillo",
+  "Leona Keller",
+  "Leona Khan",
+  "Leona Lang",
+  "Leona Mack",
+  "Leona Petrov",
+  "Leona Vance",
+  "Lucia Hollis",
+  "Lucia Ibarra",
+  "Lucia Rowe",
+  "Lucia Shah",
+  "Lucia Tate",
+  "Lucia Walsh",
+  "Malik Barros",
+  "Malik Conrad",
+  "Malik Easton",
+  "Mara Bauer",
+  "Mara Cruz",
+  "Mara Easton",
+  "Mara Mehta",
+  "Mara Patel",
+  "Mara Rowe",
+  "Marisol Beltran",
+  "Marisol Haddad",
+  "Marisol Pham",
+  "Marisol Tate",
+  "Marisol Yates",
+  "Miles Farrell",
+  "Mina Dorsey",
+  "Mina Khan",
+  "Mina Pham",
+  "Nadia Ahmed",
+  "Nadia Beltran",
+  "Nadia Haddad",
+  "Nadia Lang",
+  "Nadia Mehta",
+  "Nikhil Gill",
+  "Nikhil Kowalski",
+  "Nikhil Mack",
+  "Nikhil Rivas",
+  "Noor Dorsey",
+  "Noor Farrell",
+  "Noor Ingram",
+  "Noor Molina",
+  "Noor Vance",
+  "Noor Walsh",
+  "Omar Abbott",
+  "Omar Delgado",
+  "Omar Lozano",
+  "Omar Rao",
+  "Opal Farrell",
+  "Opal Kaplan",
+  "Opal Nwosu",
+  "Opal Patel",
+  "Opal Silva",
+  "Opal Tate",
+  "Opal Yates",
+  "Paula Acosta",
+  "Paula Cruz",
+  "Paula Kaplan",
+  "Paula Mack",
+  "Perry Conrad",
+  "Perry Ingram",
+  "Perry Larsen",
+  "Perry Madden",
+  "Perry Silva",
+  "Perry Zamora",
+  "Quentin Zamora",
+  "Rafael Farrell",
+  "Renata Beltran",
+  "Renata Nash",
+  "Renata Patel",
+  "Rhea Ahmed",
+  "Rhea Chandra",
+  "Rhea Molina",
+  "Rhea Patel",
+  "Rhea Sloan",
+  "Roland Chandra",
+  "Roland Jain",
+  "Roland Pace",
+  "Rosa Nash",
+  "Selma Garza",
+  "Selma Kowalski",
+  "Selma Soto",
+  "Selma Vance",
+  "Simone Chandra",
+  "Simone Farrell",
+  "Simone Fields",
+  "Stefan Easton",
+  "Stefan Reyes",
+  "Stefan Rowe",
+  "Tariq Beltran",
+  "Tariq Pruitt",
+  "Tariq Quigley",
+  "Tessa Nash",
+  "Tessa Webb",
+  "Tessa Yates",
+  "Theo Grady",
+  "Theo Kaplan",
+  "Theo Pruitt",
+  "Theo Tate",
+  "Uma Conrad",
+  "Uma Farrell",
+  "Uma Molina",
+  "Uma Trujillo",
+  "Vera Dorsey",
+  "Vera Petrov",
+  "Vera Zamora",
+  "Victor Banks",
+  "Victor Hale",
+  "Victor Hollis",
+  "Victor Nolan",
+  "Victor Pace",
+  "Victor Patel",
+  "Victor Trujillo",
+  "Wanda Calloway",
+  "Wanda Castillo",
+  "Wanda Soto",
+  "Yusuf Zamora",
+  "Zelda Acosta",
+  "Zelda Ahmed",
+  "Zelda Banks",
+  "Zelda Conrad",
+  "Zelda Dalton",
+  "Zelda Haddad",
+  "Zelda Obrien",
+  "Zelda Rao",
+  "Zelda Walsh"
+ ],
+ "next": {
+  "1071": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 17,
+   "total": 6.5
+  },
+  "1072": {
+   "courier": "Tallgrass",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 39.0
+  },
+  "1073": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": -5,
+   "total": 9.25
+  },
+  "1074": {
+   "courier": "Tallgrass",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 36.75
+  },
+  "1075": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 10,
+   "total": 35.25
+  },
+  "1076": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 23,
+   "total": 30.0
+  },
+  "1077": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 9.5
+  },
+  "1078": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 51.0
+  },
+  "1079": {
+   "courier": "Tallgrass",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 24.0
+  },
+  "1080": {
+   "courier": "Tallgrass",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 34.25
+  },
+  "1081": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 30.25,
+   "kind": "very late",
+   "late": 74,
+   "total": 30.25
+  },
+  "1082": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 39.5
+  },
+  "1083": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 13.25
+  },
+  "1084": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 23.25
+  },
+  "1085": {
+   "courier": "Tallgrass",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 39.25
+  },
+  "1086": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 21.5
+  },
+  "1087": {
+   "courier": "Tallgrass",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 23.5
+  },
+  "1088": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 30.0,
+   "kind": "very late",
+   "late": 100,
+   "total": 30.0
+  },
+  "1089": {
+   "courier": "Tallgrass",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 22,
+   "total": 41.5
+  },
+  "1090": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 48.0
+  },
+  "1091": {
+   "courier": "Tallgrass",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 17,
+   "total": 31.5
+  },
+  "1092": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 12.25
+  },
+  "1093": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 34.25,
+   "kind": "very late",
+   "late": 114,
+   "total": 34.25
+  },
+  "1094": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 11.5
+  },
+  "1095": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 15.25
+  },
+  "1096": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 8,
+   "total": 38.0
+  },
+  "1097": {
+   "courier": "Tallgrass",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -9,
+   "total": 21.0
+  },
+  "1098": {
+   "courier": "Tallgrass",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 24.0
+  },
+  "1099": {
+   "courier": "Tallgrass",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 26.75
+  },
+  "1100": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 45.25
+  },
+  "1101": {
+   "courier": "Tallgrass",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 18,
+   "total": 24.5
+  },
+  "1102": {
+   "courier": "Tallgrass",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -11,
+   "total": 40.25
+  },
+  "1103": {
+   "courier": "Tallgrass",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 10,
+   "total": 19.75
+  },
+  "1104": {
+   "courier": "Oakbend",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 23.75
+  },
+  "1105": {
+   "courier": "Tallgrass",
+   "day": "2026-11-23",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 22.0
+  },
+  "1106": {
+   "courier": "Tallgrass",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 24.5
+  },
+  "1107": {
+   "courier": "Tallgrass",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 40.25
+  },
+  "1108": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 23,
+   "total": 15.0
+  },
+  "1109": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 34.5
+  },
+  "1110": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 42.75
+  },
+  "1111": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 20.75
+  },
+  "1112": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 18.75
+  },
+  "1113": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 37.25
+  },
+  "1114": {
+   "courier": "Tallgrass",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 30.5
+  },
+  "1115": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 38.25
+  },
+  "1116": {
+   "courier": "Tallgrass",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 48.75
+  },
+  "1117": {
+   "courier": "Tallgrass",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 38,
+   "total": 16.5
+  },
+  "1118": {
+   "courier": "Tallgrass",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "already refunded",
+   "late": 64,
+   "total": 28.75
+  },
+  "1119": {
+   "courier": "Tallgrass",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 45.5
+  },
+  "1120": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -9,
+   "total": 57.0
+  },
+  "1121": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 25.75
+  },
+  "1122": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 20,
+   "total": 6.75
+  },
+  "1123": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 16.5
+  },
+  "1124": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 54.0
+  },
+  "1125": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 35.25
+  },
+  "1126": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 42,
+   "total": 22.25
+  },
+  "1127": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 15,
+   "total": 28.25
+  },
+  "1128": {
+   "courier": "Tallgrass",
+   "day": "2026-11-24",
+   "due": 57.5,
+   "kind": "very late",
+   "late": 98,
+   "total": 57.5
+  },
+  "1129": {
+   "courier": "Tallgrass",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 5.0
+  },
+  "1130": {
+   "courier": "Tallgrass",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 51.0
+  },
+  "1131": {
+   "courier": "Tallgrass",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 47.25
+  },
+  "1132": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 39.75
+  },
+  "1133": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 21.25
+  },
+  "1134": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 13.75
+  },
+  "1135": {
+   "courier": "Tallgrass",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 11.25
+  },
+  "1136": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 22,
+   "total": 18.75
+  },
+  "1137": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -12,
+   "total": 44.75
+  },
+  "1138": {
+   "courier": "Tallgrass",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 8.75
+  },
+  "1139": {
+   "courier": "Oakbend",
+   "day": "2026-11-24",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 89,
+   "total": 55.5
+  },
+  "1140": {
+   "courier": "Oakbend",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 23,
+   "total": 43.75
+  },
+  "1141": {
+   "courier": "Oakbend",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 31.5
+  },
+  "1142": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 32.25
+  },
+  "1143": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 20,
+   "total": 50.5
+  },
+  "1144": {
+   "courier": "Oakbend",
+   "day": "2026-11-25",
+   "due": 40.25,
+   "kind": "very late",
+   "late": 101,
+   "total": 40.25
+  },
+  "1145": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 26.5
+  },
+  "1146": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 23.25
+  },
+  "1147": {
+   "courier": "Oakbend",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "staff",
+   "late": -3,
+   "total": 29.0
+  },
+  "1148": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 20,
+   "total": 11.25
+  },
+  "1149": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 47.75
+  },
+  "1150": {
+   "courier": "Oakbend",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 23,
+   "total": 28.5
+  },
+  "1151": {
+   "courier": "Oakbend",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 21.75
+  },
+  "1152": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 33.75
+  },
+  "1153": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 24.0
+  },
+  "1154": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 47.0
+  },
+  "1155": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 16.0,
+   "kind": "very late",
+   "late": 116,
+   "total": 16.0
+  },
+  "1156": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 18,
+   "total": 23.5
+  },
+  "1157": {
+   "courier": "Oakbend",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 21.5
+  },
+  "1158": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 31.0,
+   "kind": "very late",
+   "late": 62,
+   "total": 31.0
+  },
+  "1159": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 17,
+   "total": 21.5
+  },
+  "1160": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 93,
+   "total": 20.75
+  },
+  "1161": {
+   "courier": "Oakbend",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": -1,
+   "total": 30.0
+  },
+  "1162": {
+   "courier": "Oakbend",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 40.5
+  },
+  "1163": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 43.25
+  },
+  "1164": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 18,
+   "total": 36.0
+  },
+  "1165": {
+   "courier": "Oakbend",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 42.75
+  },
+  "1166": {
+   "courier": "Oakbend",
+   "day": "2026-11-25",
+   "due": 18.75,
+   "kind": "very late",
+   "late": 77,
+   "total": 18.75
+  },
+  "1167": {
+   "courier": "Oakbend",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 14.25
+  },
+  "1168": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 8,
+   "total": 18.5
+  },
+  "1169": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 22.0
+  },
+  "1170": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 45.5
+  },
+  "1171": {
+   "courier": "Tallgrass",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 7.25
+  },
+  "1172": {
+   "courier": "Oakbend",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 43.5
+  },
+  "1173": {
+   "courier": "Oakbend",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 18,
+   "total": 53.5
+  },
+  "1174": {
+   "courier": "Oakbend",
+   "day": "2026-11-25",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 35.0
+  },
+  "1175": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 21,
+   "total": 32.75
+  },
+  "1176": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 46.0
+  },
+  "1177": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 36.75,
+   "kind": "very late",
+   "late": 53,
+   "total": 36.75
+  },
+  "1178": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 40.25
+  },
+  "1179": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 21.0
+  },
+  "1180": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 33,
+   "total": 43.75
+  },
+  "1181": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 19,
+   "total": 47.5
+  },
+  "1182": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 52.0
+  },
+  "1183": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -12,
+   "total": 38.25
+  },
+  "1184": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 43.5
+  },
+  "1185": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 41,
+   "total": 40.75
+  },
+  "1186": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 2,
+   "total": 31.25
+  },
+  "1187": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -6,
+   "total": 55.5
+  },
+  "1188": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 28.25
+  },
+  "1189": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 26,
+   "total": 15.25
+  },
+  "1190": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 32.25
+  },
+  "1191": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 19.0
+  },
+  "1192": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 15.5
+  },
+  "1193": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 41.0
+  },
+  "1194": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 16.75
+  },
+  "1195": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 32.0
+  },
+  "1196": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 15.75
+  },
+  "1197": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 44.0
+  },
+  "1198": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 36.75
+  },
+  "1199": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 28.75
+  },
+  "1200": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 40.25
+  },
+  "1201": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 38.75
+  },
+  "1202": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 40.25
+  },
+  "1203": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 37.25
+  },
+  "1204": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 20.25
+  },
+  "1205": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 6.75
+  },
+  "1206": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "staff",
+   "late": -2,
+   "total": 35.25
+  },
+  "1207": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 39,
+   "total": 21.0
+  },
+  "1208": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 40.0
+  },
+  "1209": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -6,
+   "total": 21.25
+  },
+  "1210": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 15.25
+  },
+  "1211": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 14.75
+  },
+  "1212": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 26.5,
+   "kind": "late and scanned twice",
+   "late": 62,
+   "total": 26.5
+  },
+  "1213": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 62.5
+  },
+  "1214": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "no time",
+   "late": null,
+   "total": 26.25
+  },
+  "1215": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "no time",
+   "late": null,
+   "total": 36.75
+  },
+  "1216": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 19.25
+  },
+  "1217": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 30.75
+  },
+  "1218": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 27.25
+  },
+  "1219": {
+   "courier": "Tallgrass",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 25.75
+  },
+  "1220": {
+   "courier": "Oakbend",
+   "day": "2026-11-27",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 40.0
+  },
+  "1221": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 41.0,
+   "kind": "very late",
+   "late": 55,
+   "total": 41.0
+  },
+  "1222": {
+   "courier": "Tallgrass",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 15.25
+  },
+  "1223": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 22.25
+  },
+  "1224": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -5,
+   "total": 19.25
+  },
+  "1225": {
+   "courier": "Tallgrass",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 28.5
+  },
+  "1226": {
+   "courier": "Tallgrass",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 46.25
+  },
+  "1227": {
+   "courier": "Tallgrass",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 46.0
+  },
+  "1228": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 47.0
+  },
+  "1229": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 27.5
+  },
+  "1230": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 27.5
+  },
+  "1231": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 27.0
+  },
+  "1232": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 30.25
+  },
+  "1233": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 17.25
+  },
+  "1234": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 22.25
+  },
+  "1235": {
+   "courier": "Tallgrass",
+   "day": "2026-11-28",
+   "due": 29.5,
+   "kind": "very late",
+   "late": 78,
+   "total": 29.5
+  },
+  "1236": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 21,
+   "total": 23.0
+  },
+  "1237": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "staff",
+   "late": -1,
+   "total": 11.75
+  },
+  "1238": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 41.0
+  },
+  "1239": {
+   "courier": "Tallgrass",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 48.25
+  },
+  "1240": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 34.0
+  },
+  "1241": {
+   "courier": "Tallgrass",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 36.25
+  },
+  "1242": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -9,
+   "total": 36.0
+  },
+  "1243": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 52.5
+  },
+  "1244": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -9,
+   "total": 27.25
+  },
+  "1245": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 6.5
+  },
+  "1246": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 33,
+   "total": 40.75
+  },
+  "1247": {
+   "courier": "Tallgrass",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 17.25
+  },
+  "1248": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 16.25
+  },
+  "1249": {
+   "courier": "Tallgrass",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 38,
+   "total": 26.0
+  },
+  "1250": {
+   "courier": "Tallgrass",
+   "day": "2026-11-28",
+   "due": 35.5,
+   "kind": "very late",
+   "late": 58,
+   "total": 35.5
+  },
+  "1251": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 31.75
+  },
+  "1252": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 37.25,
+   "kind": "very late",
+   "late": 110,
+   "total": 37.25
+  },
+  "1253": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 34.5
+  },
+  "1254": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 27.5
+  },
+  "1255": {
+   "courier": "Tallgrass",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 6.5
+  },
+  "1256": {
+   "courier": "Tallgrass",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 15.5
+  },
+  "1257": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 31.25
+  },
+  "1258": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "already refunded",
+   "late": 90,
+   "total": 38.0
+  },
+  "1259": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 21,
+   "total": 6.75
+  },
+  "1260": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 17.25
+  },
+  "1261": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 14.25
+  },
+  "1262": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 15,
+   "total": 37.5
+  },
+  "1263": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 27.0
+  },
+  "1264": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 31.75
+  },
+  "1265": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 45.25
+  },
+  "1266": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 41.25
+  },
+  "1267": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 36.0
+  },
+  "1268": {
+   "courier": "Tallgrass",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 29.5
+  },
+  "1269": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 48.25
+  },
+  "1270": {
+   "courier": "Oakbend",
+   "day": "2026-11-28",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 36.75
+  },
+  "1271": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 31.75
+  },
+  "1272": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 39.0
+  },
+  "1273": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 48.5
+  },
+  "1274": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 26.0
+  },
+  "1275": {
+   "courier": "Tallgrass",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 36.0
+  },
+  "1276": {
+   "courier": "Tallgrass",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 19,
+   "total": 46.75
+  },
+  "1277": {
+   "courier": "Tallgrass",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 26.5
+  },
+  "1278": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 4.25
+  },
+  "1279": {
+   "courier": "Tallgrass",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 27.0
+  },
+  "1280": {
+   "courier": "Tallgrass",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 14.75
+  },
+  "1281": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 32.0
+  },
+  "1282": {
+   "courier": "Tallgrass",
+   "day": "2026-11-29",
+   "due": 5.0,
+   "kind": "very late",
+   "late": 118,
+   "total": 5.0
+  },
+  "1283": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 57.0
+  },
+  "1284": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 11.75
+  },
+  "1285": {
+   "courier": "Tallgrass",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 36.75
+  },
+  "1286": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 29.0
+  },
+  "1287": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 18,
+   "total": 44.5
+  },
+  "1288": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 14.25
+  },
+  "1289": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 5.0
+  },
+  "1290": {
+   "courier": "Tallgrass",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 61.25
+  },
+  "1291": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 47.5
+  },
+  "1292": {
+   "courier": "Tallgrass",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -5,
+   "total": 26.5
+  },
+  "1293": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 20.25,
+   "kind": "late and scanned twice",
+   "late": 81,
+   "total": 20.25
+  },
+  "1294": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 38,
+   "total": 5.0
+  },
+  "1295": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 31.25
+  },
+  "1296": {
+   "courier": "Tallgrass",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -8,
+   "total": 35.5
+  },
+  "1297": {
+   "courier": "Tallgrass",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 38,
+   "total": 19.5
+  },
+  "1298": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 11.75
+  },
+  "1299": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 38.25
+  },
+  "1300": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 13.0
+  },
+  "1301": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 6.75
+  },
+  "1302": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 40.5,
+   "kind": "very late",
+   "late": 59,
+   "total": 40.5
+  },
+  "1303": {
+   "courier": "Tallgrass",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 10.75
+  },
+  "1304": {
+   "courier": "Tallgrass",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 56.5
+  },
+  "1305": {
+   "courier": "Tallgrass",
+   "day": "2026-11-29",
+   "due": 26.75,
+   "kind": "very late",
+   "late": 83,
+   "total": 26.75
+  },
+  "1306": {
+   "courier": "Tallgrass",
+   "day": "2026-11-29",
+   "due": 26.0,
+   "kind": "very late",
+   "late": 83,
+   "total": 26.0
+  },
+  "1307": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -9,
+   "total": 35.75
+  },
+  "1308": {
+   "courier": "Tallgrass",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 21.75
+  },
+  "1309": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 17.25,
+   "kind": "very late",
+   "late": 57,
+   "total": 17.25
+  },
+  "1310": {
+   "courier": "Tallgrass",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 18.5
+  },
+  "1311": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 45.25
+  },
+  "1312": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 24.5
+  },
+  "1313": {
+   "courier": "Oakbend",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 32.5
+  },
+  "1314": {
+   "courier": "Tallgrass",
+   "day": "2026-11-29",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 41.25
+  }
+ },
+ "next_refunds": 20,
+ "next_total": 600.25,
+ "orders": {
+  "0212": {
+   "courier": "Oakbend",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "already refunded",
+   "late": 100,
+   "total": 40.75
+  },
+  "0213": {
+   "courier": "Tallgrass",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 18.75
+  },
+  "0214": {
+   "courier": "Oakbend",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 38.5
+  },
+  "0215": {
+   "courier": "Tallgrass",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 29.5
+  },
+  "0216": {
+   "courier": "Tallgrass",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 23.75
+  },
+  "0217": {
+   "courier": "Tallgrass",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 46.0
+  },
+  "0218": {
+   "courier": "Oakbend",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -6,
+   "total": 44.0
+  },
+  "0219": {
+   "courier": "Oakbend",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 28.75
+  },
+  "0220": {
+   "courier": "Oakbend",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 37.25
+  },
+  "0221": {
+   "courier": "Tallgrass",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 20.75
+  },
+  "0222": {
+   "courier": "Oakbend",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 54.25
+  },
+  "0223": {
+   "courier": "Oakbend",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 26.25
+  },
+  "0224": {
+   "courier": "Tallgrass",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 32.5
+  },
+  "0225": {
+   "courier": "Oakbend",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 37.0
+  },
+  "0226": {
+   "courier": "Oakbend",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 39.75
+  },
+  "0227": {
+   "courier": "Oakbend",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 28.75
+  },
+  "0228": {
+   "courier": "Tallgrass",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 34.0
+  },
+  "0229": {
+   "courier": "Oakbend",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 12,
+   "total": 21.75
+  },
+  "0230": {
+   "courier": "Oakbend",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 25.75
+  },
+  "0231": {
+   "courier": "Oakbend",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 18,
+   "total": 36.25
+  },
+  "0232": {
+   "courier": "Tallgrass",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 18.75
+  },
+  "0233": {
+   "courier": "Tallgrass",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 25,
+   "total": 25.5
+  },
+  "0234": {
+   "courier": "Oakbend",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 44.0
+  },
+  "0235": {
+   "courier": "Tallgrass",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -9,
+   "total": 8.5
+  },
+  "0236": {
+   "courier": "Oakbend",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 83,
+   "total": 21.0
+  },
+  "0237": {
+   "courier": "Oakbend",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 15,
+   "total": 19.0
+  },
+  "0238": {
+   "courier": "Oakbend",
+   "day": "2026-11-02",
+   "due": 21.5,
+   "kind": "very late",
+   "late": 91,
+   "total": 21.5
+  },
+  "0239": {
+   "courier": "Oakbend",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 23,
+   "total": 28.5
+  },
+  "0240": {
+   "courier": "Tallgrass",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 45.5
+  },
+  "0241": {
+   "courier": "Tallgrass",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 14.75
+  },
+  "0242": {
+   "courier": "Tallgrass",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 4.25
+  },
+  "0243": {
+   "courier": "Tallgrass",
+   "day": "2026-11-02",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 7.25
+  },
+  "0244": {
+   "courier": "Tallgrass",
+   "day": "2026-11-02",
+   "due": 47.25,
+   "kind": "very late",
+   "late": 89,
+   "total": 47.25
+  },
+  "0245": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 35.5
+  },
+  "0246": {
+   "courier": "Tallgrass",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 20,
+   "total": 35.25
+  },
+  "0247": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 19.75
+  },
+  "0248": {
+   "courier": "Tallgrass",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 18.5
+  },
+  "0249": {
+   "courier": "Tallgrass",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 32.0
+  },
+  "0250": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": -6,
+   "total": 11.75
+  },
+  "0251": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 29.5,
+   "kind": "between the rules",
+   "late": 38,
+   "total": 29.5
+  },
+  "0252": {
+   "courier": "Tallgrass",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 12.25
+  },
+  "0253": {
+   "courier": "Tallgrass",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 23.75
+  },
+  "0254": {
+   "courier": "Tallgrass",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 23.0
+  },
+  "0255": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 31.5
+  },
+  "0256": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 36.0
+  },
+  "0257": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 21.5
+  },
+  "0258": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 22.0
+  },
+  "0259": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 31.0
+  },
+  "0260": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 35.0
+  },
+  "0261": {
+   "courier": "Tallgrass",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 36.0
+  },
+  "0262": {
+   "courier": "Tallgrass",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 22.0
+  },
+  "0263": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 4,
+   "total": 45.5
+  },
+  "0264": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 30.25
+  },
+  "0265": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "already refunded",
+   "late": 101,
+   "total": 14.25
+  },
+  "0266": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 30.0
+  },
+  "0267": {
+   "courier": "Tallgrass",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 16.75
+  },
+  "0268": {
+   "courier": "Tallgrass",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 36.75
+  },
+  "0269": {
+   "courier": "Tallgrass",
+   "day": "2026-11-03",
+   "due": 30.0,
+   "kind": "very late",
+   "late": 114,
+   "total": 30.0
+  },
+  "0270": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 47.0
+  },
+  "0271": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 23.75
+  },
+  "0272": {
+   "courier": "Tallgrass",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 15,
+   "total": 38.75
+  },
+  "0273": {
+   "courier": "Tallgrass",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 23.75
+  },
+  "0274": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 16.5
+  },
+  "0275": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 32.5
+  },
+  "0276": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 17,
+   "total": 26.5
+  },
+  "0277": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 42.25
+  },
+  "0278": {
+   "courier": "Tallgrass",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 19.0
+  },
+  "0279": {
+   "courier": "Oakbend",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 33.75
+  },
+  "0280": {
+   "courier": "Tallgrass",
+   "day": "2026-11-03",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 20,
+   "total": 15.25
+  },
+  "0281": {
+   "courier": "Oakbend",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -10,
+   "total": 15.75
+  },
+  "0282": {
+   "courier": "Oakbend",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -6,
+   "total": 32.0
+  },
+  "0283": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 40.25
+  },
+  "0284": {
+   "courier": "Oakbend",
+   "day": "2026-11-04",
+   "due": 30.25,
+   "kind": "very late",
+   "late": 67,
+   "total": 30.25
+  },
+  "0285": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 30.25
+  },
+  "0286": {
+   "courier": "Oakbend",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 37.5
+  },
+  "0287": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "staff",
+   "late": -3,
+   "total": 48.75
+  },
+  "0288": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 34.75
+  },
+  "0289": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 20,
+   "total": 46.0
+  },
+  "0290": {
+   "courier": "Oakbend",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 27.5
+  },
+  "0291": {
+   "courier": "Oakbend",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 29.75
+  },
+  "0292": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 15.75
+  },
+  "0293": {
+   "courier": "Oakbend",
+   "day": "2026-11-04",
+   "due": 38.75,
+   "kind": "between the rules",
+   "late": 38,
+   "total": 38.75
+  },
+  "0294": {
+   "courier": "Oakbend",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 9.5
+  },
+  "0295": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 61.75,
+   "kind": "between the rules",
+   "late": 33,
+   "total": 61.75
+  },
+  "0296": {
+   "courier": "Oakbend",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 41.25
+  },
+  "0297": {
+   "courier": "Oakbend",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -9,
+   "total": 45.25
+  },
+  "0298": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 54.0
+  },
+  "0299": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 30.25,
+   "kind": "very late",
+   "late": 50,
+   "total": 30.25
+  },
+  "0300": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 47.75
+  },
+  "0301": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 29.25
+  },
+  "0302": {
+   "courier": "Oakbend",
+   "day": "2026-11-04",
+   "due": 25.0,
+   "kind": "very late",
+   "late": 53,
+   "total": 25.0
+  },
+  "0303": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 20.75
+  },
+  "0304": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 28.0,
+   "kind": "between the rules",
+   "late": 37,
+   "total": 28.0
+  },
+  "0305": {
+   "courier": "Oakbend",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 30.75
+  },
+  "0306": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 11.5
+  },
+  "0307": {
+   "courier": "Oakbend",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 36.5
+  },
+  "0308": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 48.25
+  },
+  "0309": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 35.5
+  },
+  "0310": {
+   "courier": "Oakbend",
+   "day": "2026-11-04",
+   "due": 11.5,
+   "kind": "between the rules",
+   "late": 33,
+   "total": 11.5
+  },
+  "0311": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "staff",
+   "late": -1,
+   "total": 21.5
+  },
+  "0312": {
+   "courier": "Oakbend",
+   "day": "2026-11-04",
+   "due": 15.25,
+   "kind": "very late",
+   "late": 75,
+   "total": 15.25
+  },
+  "0313": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 46.5
+  },
+  "0314": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -9,
+   "total": 33.0
+  },
+  "0315": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 56.5,
+   "kind": "between the rules",
+   "late": 34,
+   "total": 56.5
+  },
+  "0316": {
+   "courier": "Oakbend",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 50.25
+  },
+  "0317": {
+   "courier": "Tallgrass",
+   "day": "2026-11-04",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 10.75
+  },
+  "0318": {
+   "courier": "Tallgrass",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 28.25
+  },
+  "0319": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 28.25
+  },
+  "0320": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 31.75,
+   "kind": "very late",
+   "late": 94,
+   "total": 31.75
+  },
+  "0321": {
+   "courier": "Tallgrass",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -10,
+   "total": 9.5
+  },
+  "0322": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 33.5
+  },
+  "0323": {
+   "courier": "Tallgrass",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 2,
+   "total": 49.75
+  },
+  "0324": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 40.0
+  },
+  "0325": {
+   "courier": "Tallgrass",
+   "day": "2026-11-05",
+   "due": 20.25,
+   "kind": "very late",
+   "late": 91,
+   "total": 20.25
+  },
+  "0326": {
+   "courier": "Tallgrass",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 40.75
+  },
+  "0327": {
+   "courier": "Tallgrass",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 34.25
+  },
+  "0328": {
+   "courier": "Tallgrass",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 28.75
+  },
+  "0329": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 7.25
+  },
+  "0330": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 30.25
+  },
+  "0331": {
+   "courier": "Tallgrass",
+   "day": "2026-11-05",
+   "due": 15.75,
+   "kind": "very late",
+   "late": 55,
+   "total": 15.75
+  },
+  "0332": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 45.25
+  },
+  "0333": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 25.5
+  },
+  "0334": {
+   "courier": "Tallgrass",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 15.25
+  },
+  "0335": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "already refunded",
+   "late": 52,
+   "total": 11.75
+  },
+  "0336": {
+   "courier": "Tallgrass",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -6,
+   "total": 60.5
+  },
+  "0337": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 53.5
+  },
+  "0338": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 41.25
+  },
+  "0339": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 41.25
+  },
+  "0340": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 19.5
+  },
+  "0341": {
+   "courier": "Tallgrass",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 22,
+   "total": 36.0
+  },
+  "0342": {
+   "courier": "Tallgrass",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 61.25
+  },
+  "0343": {
+   "courier": "Tallgrass",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "staff",
+   "late": -4,
+   "total": 27.5
+  },
+  "0344": {
+   "courier": "Tallgrass",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 23.75
+  },
+  "0345": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 12.75
+  },
+  "0346": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 51.25
+  },
+  "0347": {
+   "courier": "Tallgrass",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 24,
+   "total": 14.25
+  },
+  "0348": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 15.25
+  },
+  "0349": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 59.0
+  },
+  "0350": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 32.75
+  },
+  "0351": {
+   "courier": "Tallgrass",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "no time",
+   "late": null,
+   "total": 33.0
+  },
+  "0352": {
+   "courier": "Tallgrass",
+   "day": "2026-11-05",
+   "due": 23.75,
+   "kind": "late and scanned twice",
+   "late": 76,
+   "total": 23.75
+  },
+  "0353": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 26.0
+  },
+  "0354": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 15,
+   "total": 14.0
+  },
+  "0355": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 24.5
+  },
+  "0356": {
+   "courier": "Oakbend",
+   "day": "2026-11-05",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -6,
+   "total": 46.75
+  },
+  "0357": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 47.0
+  },
+  "0358": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 38.75,
+   "kind": "between the rules",
+   "late": 40,
+   "total": 38.75
+  },
+  "0359": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 36.0
+  },
+  "0360": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 43.75
+  },
+  "0361": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 17.5,
+   "kind": "very late",
+   "late": 71,
+   "total": 17.5
+  },
+  "0362": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 39.75
+  },
+  "0363": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 54.0
+  },
+  "0364": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 30.5
+  },
+  "0365": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 19,
+   "total": 34.0
+  },
+  "0366": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 21.0
+  },
+  "0367": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 24.0
+  },
+  "0368": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 56.75
+  },
+  "0369": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -5,
+   "total": 6.75
+  },
+  "0370": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 6.5
+  },
+  "0371": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 18.75
+  },
+  "0372": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 6.5
+  },
+  "0373": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 44.25
+  },
+  "0374": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 5.0
+  },
+  "0375": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 32.5
+  },
+  "0376": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 34.5
+  },
+  "0377": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 19,
+   "total": 22.75
+  },
+  "0378": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 27.5,
+   "kind": "very late",
+   "late": 89,
+   "total": 27.5
+  },
+  "0379": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 19,
+   "total": 13.25
+  },
+  "0380": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 24,
+   "total": 33.5
+  },
+  "0381": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 47.75
+  },
+  "0382": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 15.75
+  },
+  "0383": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 17,
+   "total": 36.75
+  },
+  "0384": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 95,
+   "total": 47.5
+  },
+  "0385": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 14.75
+  },
+  "0386": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -5,
+   "total": 51.5
+  },
+  "0387": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 39.75,
+   "kind": "very late",
+   "late": 68,
+   "total": 39.75
+  },
+  "0388": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 48.5
+  },
+  "0389": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 33.5
+  },
+  "0390": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 28.25
+  },
+  "0391": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 20.25
+  },
+  "0392": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 2,
+   "total": 29.5
+  },
+  "0393": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 23.0
+  },
+  "0394": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "already refunded",
+   "late": 63,
+   "total": 36.75
+  },
+  "0395": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -11,
+   "total": 34.25
+  },
+  "0396": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 41.75
+  },
+  "0397": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 44.5
+  },
+  "0398": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 22,
+   "total": 39.5
+  },
+  "0399": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 28.75,
+   "kind": "very late",
+   "late": 49,
+   "total": 28.75
+  },
+  "0400": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 47.5
+  },
+  "0401": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 21.5
+  },
+  "0402": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 42.25
+  },
+  "0403": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 19,
+   "total": 35.0
+  },
+  "0404": {
+   "courier": "Tallgrass",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 17,
+   "total": 38.75
+  },
+  "0405": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 14.75
+  },
+  "0406": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 30.75,
+   "kind": "very late",
+   "late": 56,
+   "total": 30.75
+  },
+  "0407": {
+   "courier": "Oakbend",
+   "day": "2026-11-06",
+   "due": 33.25,
+   "kind": "very late",
+   "late": 73,
+   "total": 33.25
+  },
+  "0408": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 24,
+   "total": 26.75
+  },
+  "0409": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 16.5
+  },
+  "0410": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 63.75
+  },
+  "0411": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 28.25
+  },
+  "0412": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 22.75
+  },
+  "0413": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 41.75
+  },
+  "0414": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 14.75
+  },
+  "0415": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 18.75
+  },
+  "0416": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 30.75,
+   "kind": "very late",
+   "late": 78,
+   "total": 30.75
+  },
+  "0417": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 22,
+   "total": 41.25
+  },
+  "0418": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 15,
+   "total": 22.75
+  },
+  "0419": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 30.25
+  },
+  "0420": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 46.0
+  },
+  "0421": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 19,
+   "total": 22.0
+  },
+  "0422": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 22.0
+  },
+  "0423": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 28.25,
+   "kind": "late and scanned twice",
+   "late": 65,
+   "total": 28.25
+  },
+  "0424": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 6,
+   "total": 42.25
+  },
+  "0425": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 18.25,
+   "kind": "very late",
+   "late": 113,
+   "total": 18.25
+  },
+  "0426": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 40.5
+  },
+  "0427": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 22,
+   "total": 36.75
+  },
+  "0428": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 21,
+   "total": 49.5
+  },
+  "0429": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 50.25
+  },
+  "0430": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 22,
+   "total": 26.25
+  },
+  "0431": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 27.25
+  },
+  "0432": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 5.0
+  },
+  "0433": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 14.75
+  },
+  "0434": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 24.0
+  },
+  "0435": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 36.5,
+   "kind": "very late",
+   "late": 109,
+   "total": 36.5
+  },
+  "0436": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -6,
+   "total": 28.5
+  },
+  "0437": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 34.25
+  },
+  "0438": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 36.0
+  },
+  "0439": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 47.0
+  },
+  "0440": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 27.5,
+   "kind": "very late",
+   "late": 84,
+   "total": 27.5
+  },
+  "0441": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 88,
+   "total": 48.25
+  },
+  "0442": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 11,
+   "total": 28.75
+  },
+  "0443": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 47.25
+  },
+  "0444": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 18.25
+  },
+  "0445": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 43.5
+  },
+  "0446": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 11.0
+  },
+  "0447": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 53.75
+  },
+  "0448": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 42.0
+  },
+  "0449": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 31.75
+  },
+  "0450": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 18,
+   "total": 22.5
+  },
+  "0451": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 49.0
+  },
+  "0452": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 48.5
+  },
+  "0453": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 35.25
+  },
+  "0454": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 66.25,
+   "kind": "between the rules",
+   "late": 33,
+   "total": 66.25
+  },
+  "0455": {
+   "courier": "Oakbend",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 59.75
+  },
+  "0456": {
+   "courier": "Tallgrass",
+   "day": "2026-11-07",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 8.5
+  },
+  "0457": {
+   "courier": "Tallgrass",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 26.0
+  },
+  "0458": {
+   "courier": "Tallgrass",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 33.75
+  },
+  "0459": {
+   "courier": "Tallgrass",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 35.25
+  },
+  "0460": {
+   "courier": "Tallgrass",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": -6,
+   "total": 11.5
+  },
+  "0461": {
+   "courier": "Tallgrass",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 54.25
+  },
+  "0462": {
+   "courier": "Tallgrass",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 38.75
+  },
+  "0463": {
+   "courier": "Tallgrass",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 10,
+   "total": 32.25
+  },
+  "0464": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 23.75
+  },
+  "0465": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 8.5
+  },
+  "0466": {
+   "courier": "Tallgrass",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -5,
+   "total": 30.0
+  },
+  "0467": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 5,
+   "total": 42.0
+  },
+  "0468": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -10,
+   "total": 62.0
+  },
+  "0469": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 43.75
+  },
+  "0470": {
+   "courier": "Tallgrass",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 10.75
+  },
+  "0471": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 17,
+   "total": 27.0
+  },
+  "0472": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 33.25
+  },
+  "0473": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 32.5
+  },
+  "0474": {
+   "courier": "Tallgrass",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 14.25
+  },
+  "0475": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 58.25
+  },
+  "0476": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 53.75
+  },
+  "0477": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 31.25
+  },
+  "0478": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -9,
+   "total": 21.5
+  },
+  "0479": {
+   "courier": "Tallgrass",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 15,
+   "total": 31.0
+  },
+  "0480": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 50.0
+  },
+  "0481": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 31.75
+  },
+  "0482": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 17,
+   "total": 38.25
+  },
+  "0483": {
+   "courier": "Tallgrass",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 18,
+   "total": 32.0
+  },
+  "0484": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 34.0
+  },
+  "0485": {
+   "courier": "Tallgrass",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 26.0
+  },
+  "0486": {
+   "courier": "Tallgrass",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 56.75
+  },
+  "0487": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 46.75
+  },
+  "0488": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 39.25,
+   "kind": "between the rules",
+   "late": 37,
+   "total": 39.25
+  },
+  "0489": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 12.25
+  },
+  "0490": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 45.25
+  },
+  "0491": {
+   "courier": "Tallgrass",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 30.0
+  },
+  "0492": {
+   "courier": "Tallgrass",
+   "day": "2026-11-08",
+   "due": 21.5,
+   "kind": "between the rules",
+   "late": 38,
+   "total": 21.5
+  },
+  "0493": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 19.5,
+   "kind": "very late",
+   "late": 89,
+   "total": 19.5
+  },
+  "0494": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 28.25
+  },
+  "0495": {
+   "courier": "Tallgrass",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 36.25
+  },
+  "0496": {
+   "courier": "Oakbend",
+   "day": "2026-11-08",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 37.5
+  },
+  "0497": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 13.0
+  },
+  "0498": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 13.25
+  },
+  "0499": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "already refunded",
+   "late": 99,
+   "total": 48.5
+  },
+  "0500": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 25,
+   "total": 29.5
+  },
+  "0501": {
+   "courier": "Oakbend",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 23.25
+  },
+  "0502": {
+   "courier": "Oakbend",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 35.0
+  },
+  "0503": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 26.5
+  },
+  "0504": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 53.25
+  },
+  "0505": {
+   "courier": "Oakbend",
+   "day": "2026-11-09",
+   "due": 15.75,
+   "kind": "between the rules",
+   "late": 41,
+   "total": 15.75
+  },
+  "0506": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 46.75
+  },
+  "0507": {
+   "courier": "Oakbend",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 7.25
+  },
+  "0508": {
+   "courier": "Oakbend",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -5,
+   "total": 22.75
+  },
+  "0509": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 49.75
+  },
+  "0510": {
+   "courier": "Oakbend",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 40.5
+  },
+  "0511": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 25.25
+  },
+  "0512": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "staff",
+   "late": -2,
+   "total": 42.75
+  },
+  "0513": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 41.75
+  },
+  "0514": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 47.0
+  },
+  "0515": {
+   "courier": "Oakbend",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 33.75
+  },
+  "0516": {
+   "courier": "Oakbend",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 24,
+   "total": 25.25
+  },
+  "0517": {
+   "courier": "Oakbend",
+   "day": "2026-11-09",
+   "due": 18.25,
+   "kind": "very late",
+   "late": 76,
+   "total": 18.25
+  },
+  "0518": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 18,
+   "total": 21.25
+  },
+  "0519": {
+   "courier": "Oakbend",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 27,
+   "total": 34.75
+  },
+  "0520": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -8,
+   "total": 16.25
+  },
+  "0521": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 19.5,
+   "kind": "very late",
+   "late": 78,
+   "total": 19.5
+  },
+  "0522": {
+   "courier": "Oakbend",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "no time",
+   "late": null,
+   "total": 67.5
+  },
+  "0523": {
+   "courier": "Oakbend",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 17,
+   "total": 26.0
+  },
+  "0524": {
+   "courier": "Oakbend",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 53,
+   "total": 22.5
+  },
+  "0525": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 57.75
+  },
+  "0526": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 33.25
+  },
+  "0527": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 24.5
+  },
+  "0528": {
+   "courier": "Oakbend",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 19,
+   "total": 29.25
+  },
+  "0529": {
+   "courier": "Oakbend",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 34.0
+  },
+  "0530": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 22,
+   "total": 26.5
+  },
+  "0531": {
+   "courier": "Tallgrass",
+   "day": "2026-11-09",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 33.75
+  },
+  "0532": {
+   "courier": "Oakbend",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 47.25
+  },
+  "0533": {
+   "courier": "Oakbend",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 46.0
+  },
+  "0534": {
+   "courier": "Tallgrass",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 35.5
+  },
+  "0535": {
+   "courier": "Tallgrass",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 29.0
+  },
+  "0536": {
+   "courier": "Tallgrass",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 19.5
+  },
+  "0537": {
+   "courier": "Tallgrass",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 34.0
+  },
+  "0538": {
+   "courier": "Tallgrass",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 18,
+   "total": 13.5
+  },
+  "0539": {
+   "courier": "Oakbend",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 27.25
+  },
+  "0540": {
+   "courier": "Oakbend",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 42.25
+  },
+  "0541": {
+   "courier": "Oakbend",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 23,
+   "total": 17.25
+  },
+  "0542": {
+   "courier": "Oakbend",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 29.5
+  },
+  "0543": {
+   "courier": "Tallgrass",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 0,
+   "total": 20.0
+  },
+  "0544": {
+   "courier": "Oakbend",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 43.25
+  },
+  "0545": {
+   "courier": "Tallgrass",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 34.75
+  },
+  "0546": {
+   "courier": "Tallgrass",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 36.0
+  },
+  "0547": {
+   "courier": "Oakbend",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 23.25
+  },
+  "0548": {
+   "courier": "Oakbend",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 5.0
+  },
+  "0549": {
+   "courier": "Oakbend",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 38.5
+  },
+  "0550": {
+   "courier": "Tallgrass",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "already refunded",
+   "late": 82,
+   "total": 41.0
+  },
+  "0551": {
+   "courier": "Oakbend",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -9,
+   "total": 5.0
+  },
+  "0552": {
+   "courier": "Tallgrass",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 32.0
+  },
+  "0553": {
+   "courier": "Tallgrass",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 28.25
+  },
+  "0554": {
+   "courier": "Tallgrass",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 6.5
+  },
+  "0555": {
+   "courier": "Oakbend",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 59.5
+  },
+  "0556": {
+   "courier": "Oakbend",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "no time",
+   "late": null,
+   "total": 36.5
+  },
+  "0557": {
+   "courier": "Oakbend",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 28.5
+  },
+  "0558": {
+   "courier": "Tallgrass",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 35.75
+  },
+  "0559": {
+   "courier": "Tallgrass",
+   "day": "2026-11-10",
+   "due": 6.5,
+   "kind": "very late",
+   "late": 67,
+   "total": 6.5
+  },
+  "0560": {
+   "courier": "Tallgrass",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 46.75
+  },
+  "0561": {
+   "courier": "Tallgrass",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 21.75
+  },
+  "0562": {
+   "courier": "Oakbend",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 15,
+   "total": 26.75
+  },
+  "0563": {
+   "courier": "Oakbend",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "already refunded",
+   "late": 91,
+   "total": 26.5
+  },
+  "0564": {
+   "courier": "Tallgrass",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 20.75
+  },
+  "0565": {
+   "courier": "Oakbend",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 49.75
+  },
+  "0566": {
+   "courier": "Tallgrass",
+   "day": "2026-11-10",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 7.25
+  },
+  "0567": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 18,
+   "total": 66.25
+  },
+  "0568": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 51.75,
+   "kind": "very late",
+   "late": 82,
+   "total": 51.75
+  },
+  "0569": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 39.0
+  },
+  "0570": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 26.0,
+   "kind": "very late",
+   "late": 75,
+   "total": 26.0
+  },
+  "0571": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 15,
+   "total": 29.0
+  },
+  "0572": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 54,
+   "total": 39.25
+  },
+  "0573": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 22,
+   "total": 33.5
+  },
+  "0574": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 14.25
+  },
+  "0575": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -8,
+   "total": 43.25
+  },
+  "0576": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 19.5
+  },
+  "0577": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 18,
+   "total": 4.25
+  },
+  "0578": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 42.25
+  },
+  "0579": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 12.25
+  },
+  "0580": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 39.75
+  },
+  "0581": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 41.0
+  },
+  "0582": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 21,
+   "total": 50.5
+  },
+  "0583": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 34.25
+  },
+  "0584": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 20,
+   "total": 26.75
+  },
+  "0585": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 17,
+   "total": 37.25
+  },
+  "0586": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 4,
+   "total": 12.25
+  },
+  "0587": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 15.75
+  },
+  "0588": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 7,
+   "total": 23.75
+  },
+  "0589": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 54.75
+  },
+  "0590": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 22.25
+  },
+  "0591": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 11.0
+  },
+  "0592": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 9.5
+  },
+  "0593": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 57.75
+  },
+  "0594": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 19,
+   "total": 41.5
+  },
+  "0595": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 45.5
+  },
+  "0596": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 56.75
+  },
+  "0597": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 16.0
+  },
+  "0598": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 28.0
+  },
+  "0599": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 55,
+   "total": 22.5
+  },
+  "0600": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 37.0,
+   "kind": "between the rules",
+   "late": 41,
+   "total": 37.0
+  },
+  "0601": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 43.25
+  },
+  "0602": {
+   "courier": "Oakbend",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 21.75
+  },
+  "0603": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 39.75
+  },
+  "0604": {
+   "courier": "Tallgrass",
+   "day": "2026-11-11",
+   "due": 18.25,
+   "kind": "between the rules",
+   "late": 38,
+   "total": 18.25
+  },
+  "0605": {
+   "courier": "Tallgrass",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 7.25
+  },
+  "0606": {
+   "courier": "Oakbend",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 18,
+   "total": 28.25
+  },
+  "0607": {
+   "courier": "Tallgrass",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -11,
+   "total": 21.75
+  },
+  "0608": {
+   "courier": "Tallgrass",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 20.75
+  },
+  "0609": {
+   "courier": "Tallgrass",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 38.25
+  },
+  "0610": {
+   "courier": "Oakbend",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 32.5
+  },
+  "0611": {
+   "courier": "Oakbend",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 35.5
+  },
+  "0612": {
+   "courier": "Oakbend",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 41.5
+  },
+  "0613": {
+   "courier": "Oakbend",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 62.5
+  },
+  "0614": {
+   "courier": "Tallgrass",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 16.75
+  },
+  "0615": {
+   "courier": "Oakbend",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 15,
+   "total": 29.5
+  },
+  "0616": {
+   "courier": "Tallgrass",
+   "day": "2026-11-12",
+   "due": 26.5,
+   "kind": "very late",
+   "late": 94,
+   "total": 26.5
+  },
+  "0617": {
+   "courier": "Tallgrass",
+   "day": "2026-11-12",
+   "due": 38.75,
+   "kind": "between the rules",
+   "late": 39,
+   "total": 38.75
+  },
+  "0618": {
+   "courier": "Oakbend",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 15.75
+  },
+  "0619": {
+   "courier": "Oakbend",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 20.75
+  },
+  "0620": {
+   "courier": "Tallgrass",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 14.75
+  },
+  "0621": {
+   "courier": "Tallgrass",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 50.25
+  },
+  "0622": {
+   "courier": "Oakbend",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 37.5
+  },
+  "0623": {
+   "courier": "Oakbend",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 26.25
+  },
+  "0624": {
+   "courier": "Tallgrass",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 18.75
+  },
+  "0625": {
+   "courier": "Oakbend",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 42.25
+  },
+  "0626": {
+   "courier": "Oakbend",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 6.5
+  },
+  "0627": {
+   "courier": "Oakbend",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 0,
+   "total": 11.25
+  },
+  "0628": {
+   "courier": "Tallgrass",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 33.75
+  },
+  "0629": {
+   "courier": "Oakbend",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 32.0
+  },
+  "0630": {
+   "courier": "Oakbend",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 38.75
+  },
+  "0631": {
+   "courier": "Tallgrass",
+   "day": "2026-11-12",
+   "due": 49.5,
+   "kind": "very late",
+   "late": 61,
+   "total": 49.5
+  },
+  "0632": {
+   "courier": "Oakbend",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 36.0
+  },
+  "0633": {
+   "courier": "Tallgrass",
+   "day": "2026-11-12",
+   "due": 34.5,
+   "kind": "very late",
+   "late": 72,
+   "total": 34.5
+  },
+  "0634": {
+   "courier": "Oakbend",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 8.75
+  },
+  "0635": {
+   "courier": "Tallgrass",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 15.25
+  },
+  "0636": {
+   "courier": "Tallgrass",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 36.5
+  },
+  "0637": {
+   "courier": "Oakbend",
+   "day": "2026-11-12",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 8.75
+  },
+  "0638": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 35.25
+  },
+  "0639": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 20,
+   "total": 46.0
+  },
+  "0640": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 48.5,
+   "kind": "late and scanned twice",
+   "late": 88,
+   "total": 48.5
+  },
+  "0641": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 16.75
+  },
+  "0642": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 48.75
+  },
+  "0643": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -10,
+   "total": 34.25
+  },
+  "0644": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 20,
+   "total": 33.5
+  },
+  "0645": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 14.0
+  },
+  "0646": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 35.25
+  },
+  "0647": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 48.0,
+   "kind": "very late",
+   "late": 63,
+   "total": 48.0
+  },
+  "0648": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 37.25
+  },
+  "0649": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -9,
+   "total": 48.25
+  },
+  "0650": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 18,
+   "total": 47.5
+  },
+  "0651": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -10,
+   "total": 7.25
+  },
+  "0652": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 20.75
+  },
+  "0653": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 24,
+   "total": 31.0
+  },
+  "0654": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 43.25
+  },
+  "0655": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -6,
+   "total": 37.25
+  },
+  "0656": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 34.5
+  },
+  "0657": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 14.25
+  },
+  "0658": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 20,
+   "total": 5.0
+  },
+  "0659": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "staff",
+   "late": -2,
+   "total": 19.75
+  },
+  "0660": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 48.75
+  },
+  "0661": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 34.75
+  },
+  "0662": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 50.5
+  },
+  "0663": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 23.75
+  },
+  "0664": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 27.5
+  },
+  "0665": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 16.5
+  },
+  "0666": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 20,
+   "total": 47.0
+  },
+  "0667": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 22,
+   "total": 28.75
+  },
+  "0668": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 26.5
+  },
+  "0669": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 26.0
+  },
+  "0670": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 22.0
+  },
+  "0671": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 12.25
+  },
+  "0672": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 17,
+   "total": 30.0
+  },
+  "0673": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 47.5
+  },
+  "0674": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -12,
+   "total": 41.0
+  },
+  "0675": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 30.75
+  },
+  "0676": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 35.0
+  },
+  "0677": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -8,
+   "total": 16.5
+  },
+  "0678": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "staff",
+   "late": -1,
+   "total": 37.0
+  },
+  "0679": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 39.75,
+   "kind": "between the rules",
+   "late": 40,
+   "total": 39.75
+  },
+  "0680": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "no time",
+   "late": null,
+   "total": 24.5
+  },
+  "0681": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 29.75
+  },
+  "0682": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 37.75
+  },
+  "0683": {
+   "courier": "Oakbend",
+   "day": "2026-11-13",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 34.75
+  },
+  "0684": {
+   "courier": "Tallgrass",
+   "day": "2026-11-13",
+   "due": 38.5,
+   "kind": "very late",
+   "late": 76,
+   "total": 38.5
+  },
+  "0685": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 36.5
+  },
+  "0686": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 22.5
+  },
+  "0687": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 17,
+   "total": 41.0
+  },
+  "0688": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 20,
+   "total": 15.75
+  },
+  "0689": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 24,
+   "total": 60.25
+  },
+  "0690": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 36.25,
+   "kind": "very late",
+   "late": 101,
+   "total": 36.25
+  },
+  "0691": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 44.5
+  },
+  "0692": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 34.5
+  },
+  "0693": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 11.5
+  },
+  "0694": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 25.25
+  },
+  "0695": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 35.25
+  },
+  "0696": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 40.0
+  },
+  "0697": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 38.5
+  },
+  "0698": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 22,
+   "total": 20.0
+  },
+  "0699": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 12.25
+  },
+  "0700": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 44.0,
+   "kind": "very late",
+   "late": 117,
+   "total": 44.0
+  },
+  "0701": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 35.75
+  },
+  "0702": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 20.25
+  },
+  "0703": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 36.25
+  },
+  "0704": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 30.5
+  },
+  "0705": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 55.75
+  },
+  "0706": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 26.5
+  },
+  "0707": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 31.25,
+   "kind": "very late",
+   "late": 82,
+   "total": 31.25
+  },
+  "0708": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 21.0
+  },
+  "0709": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 9.5,
+   "kind": "very late",
+   "late": 64,
+   "total": 9.5
+  },
+  "0710": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 11.75
+  },
+  "0711": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 33.25
+  },
+  "0712": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 47.5
+  },
+  "0713": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 24.0
+  },
+  "0714": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 28.0,
+   "kind": "very late",
+   "late": 69,
+   "total": 28.0
+  },
+  "0715": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 23.75
+  },
+  "0716": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 26.0
+  },
+  "0717": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 55.5,
+   "kind": "between the rules",
+   "late": 37,
+   "total": 55.5
+  },
+  "0718": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 21,
+   "total": 10.75
+  },
+  "0719": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 32.25
+  },
+  "0720": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 25.75
+  },
+  "0721": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 47.75,
+   "kind": "very late",
+   "late": 50,
+   "total": 47.75
+  },
+  "0722": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 36.75
+  },
+  "0723": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 26.25
+  },
+  "0724": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 12.75
+  },
+  "0725": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 58.25
+  },
+  "0726": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 31.0
+  },
+  "0727": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 42.5
+  },
+  "0728": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 13.25
+  },
+  "0729": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 31.25
+  },
+  "0730": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 26.5
+  },
+  "0731": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 51.25
+  },
+  "0732": {
+   "courier": "Tallgrass",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 29.75
+  },
+  "0733": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 30.0
+  },
+  "0734": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 17.25
+  },
+  "0735": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 19,
+   "total": 46.75
+  },
+  "0736": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 19.5
+  },
+  "0737": {
+   "courier": "Oakbend",
+   "day": "2026-11-14",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 50.5
+  },
+  "0738": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 19.5
+  },
+  "0739": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 8.5
+  },
+  "0740": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 5.0
+  },
+  "0741": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -6,
+   "total": 35.0
+  },
+  "0742": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 63.0
+  },
+  "0743": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 23.0,
+   "kind": "very late",
+   "late": 106,
+   "total": 23.0
+  },
+  "0744": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 2,
+   "total": 43.0
+  },
+  "0745": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 21,
+   "total": 27.5
+  },
+  "0746": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 6.5
+  },
+  "0747": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "already refunded",
+   "late": 50,
+   "total": 18.5
+  },
+  "0748": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -9,
+   "total": 19.25
+  },
+  "0749": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 41.0
+  },
+  "0750": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 36.25
+  },
+  "0751": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 38.25
+  },
+  "0752": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 21.25,
+   "kind": "very late",
+   "late": 57,
+   "total": 21.25
+  },
+  "0753": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 53.0
+  },
+  "0754": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 17,
+   "total": 24.0
+  },
+  "0755": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 6,
+   "total": 34.75
+  },
+  "0756": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -5,
+   "total": 31.75
+  },
+  "0757": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 35.25
+  },
+  "0758": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 38.75
+  },
+  "0759": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 20,
+   "total": 37.75
+  },
+  "0760": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "already refunded",
+   "late": 53,
+   "total": 25.75
+  },
+  "0761": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 13.75
+  },
+  "0762": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 42.5,
+   "kind": "late and scanned twice",
+   "late": 71,
+   "total": 42.5
+  },
+  "0763": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 32.75,
+   "kind": "very late",
+   "late": 54,
+   "total": 32.75
+  },
+  "0764": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 17,
+   "total": 53.25
+  },
+  "0765": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 46.75
+  },
+  "0766": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 21.75
+  },
+  "0767": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 28.75
+  },
+  "0768": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "already refunded",
+   "late": 75,
+   "total": 29.5
+  },
+  "0769": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 38.25
+  },
+  "0770": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 53.25
+  },
+  "0771": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 32.5
+  },
+  "0772": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "no time",
+   "late": null,
+   "total": 34.25
+  },
+  "0773": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 33.0
+  },
+  "0774": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 41.0
+  },
+  "0775": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 26.0
+  },
+  "0776": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 23.0
+  },
+  "0777": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -8,
+   "total": 12.25
+  },
+  "0778": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 20,
+   "total": 28.75
+  },
+  "0779": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 44.75
+  },
+  "0780": {
+   "courier": "Oakbend",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 35.75
+  },
+  "0781": {
+   "courier": "Tallgrass",
+   "day": "2026-11-15",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 6.75
+  },
+  "0782": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 16.5
+  },
+  "0783": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 28.5
+  },
+  "0784": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 20,
+   "total": 23.25
+  },
+  "0785": {
+   "courier": "Oakbend",
+   "day": "2026-11-16",
+   "due": 38.25,
+   "kind": "very late",
+   "late": 107,
+   "total": 38.25
+  },
+  "0786": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 14.25
+  },
+  "0787": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 31.0
+  },
+  "0788": {
+   "courier": "Oakbend",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 40.25
+  },
+  "0789": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 42.5
+  },
+  "0790": {
+   "courier": "Oakbend",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 41.25
+  },
+  "0791": {
+   "courier": "Oakbend",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 37.0
+  },
+  "0792": {
+   "courier": "Oakbend",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 25.75
+  },
+  "0793": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 43.5
+  },
+  "0794": {
+   "courier": "Oakbend",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -9,
+   "total": 53.0
+  },
+  "0795": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 21.5
+  },
+  "0796": {
+   "courier": "Oakbend",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 34,
+   "total": 27.5
+  },
+  "0797": {
+   "courier": "Oakbend",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 21.75
+  },
+  "0798": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 47.0
+  },
+  "0799": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 21.5
+  },
+  "0800": {
+   "courier": "Oakbend",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 22.25
+  },
+  "0801": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 20.75
+  },
+  "0802": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -6,
+   "total": 19.5
+  },
+  "0803": {
+   "courier": "Oakbend",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 12.25
+  },
+  "0804": {
+   "courier": "Oakbend",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 31.75
+  },
+  "0805": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 33.0
+  },
+  "0806": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 80,
+   "total": 19.25
+  },
+  "0807": {
+   "courier": "Oakbend",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 13.75
+  },
+  "0808": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 5.0,
+   "kind": "very late",
+   "late": 80,
+   "total": 5.0
+  },
+  "0809": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 32.0
+  },
+  "0810": {
+   "courier": "Oakbend",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "already refunded",
+   "late": 92,
+   "total": 52.75
+  },
+  "0811": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 39.5
+  },
+  "0812": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 60.0
+  },
+  "0813": {
+   "courier": "Oakbend",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 29.0
+  },
+  "0814": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 15,
+   "total": 38.75
+  },
+  "0815": {
+   "courier": "Oakbend",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 40.5
+  },
+  "0816": {
+   "courier": "Tallgrass",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -12,
+   "total": 33.0
+  },
+  "0817": {
+   "courier": "Oakbend",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 32.25
+  },
+  "0818": {
+   "courier": "Oakbend",
+   "day": "2026-11-16",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 8.75
+  },
+  "0819": {
+   "courier": "Tallgrass",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 21,
+   "total": 48.25
+  },
+  "0820": {
+   "courier": "Tallgrass",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "already refunded",
+   "late": 57,
+   "total": 23.0
+  },
+  "0821": {
+   "courier": "Oakbend",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 5.0
+  },
+  "0822": {
+   "courier": "Oakbend",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 68.25
+  },
+  "0823": {
+   "courier": "Tallgrass",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 19.5
+  },
+  "0824": {
+   "courier": "Tallgrass",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 6.75
+  },
+  "0825": {
+   "courier": "Tallgrass",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 35.5
+  },
+  "0826": {
+   "courier": "Oakbend",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 47.75
+  },
+  "0827": {
+   "courier": "Oakbend",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 42.0
+  },
+  "0828": {
+   "courier": "Tallgrass",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "staff",
+   "late": -8,
+   "total": 8.75
+  },
+  "0829": {
+   "courier": "Tallgrass",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -6,
+   "total": 21.75
+  },
+  "0830": {
+   "courier": "Tallgrass",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 20.25
+  },
+  "0831": {
+   "courier": "Oakbend",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 21,
+   "total": 23.25
+  },
+  "0832": {
+   "courier": "Oakbend",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 39,
+   "total": 60.5
+  },
+  "0833": {
+   "courier": "Oakbend",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 17.25
+  },
+  "0834": {
+   "courier": "Tallgrass",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 8.5
+  },
+  "0835": {
+   "courier": "Tallgrass",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 46.5
+  },
+  "0836": {
+   "courier": "Oakbend",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 35.75
+  },
+  "0837": {
+   "courier": "Oakbend",
+   "day": "2026-11-17",
+   "due": 32.5,
+   "kind": "very late",
+   "late": 117,
+   "total": 32.5
+  },
+  "0838": {
+   "courier": "Oakbend",
+   "day": "2026-11-17",
+   "due": 39.75,
+   "kind": "very late",
+   "late": 103,
+   "total": 39.75
+  },
+  "0839": {
+   "courier": "Tallgrass",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 36.25
+  },
+  "0840": {
+   "courier": "Tallgrass",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 51.25
+  },
+  "0841": {
+   "courier": "Tallgrass",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 23.75
+  },
+  "0842": {
+   "courier": "Tallgrass",
+   "day": "2026-11-17",
+   "due": 40.5,
+   "kind": "late and scanned twice",
+   "late": 81,
+   "total": 40.5
+  },
+  "0843": {
+   "courier": "Oakbend",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 62.25
+  },
+  "0844": {
+   "courier": "Oakbend",
+   "day": "2026-11-17",
+   "due": 19.5,
+   "kind": "very late",
+   "late": 104,
+   "total": 19.5
+  },
+  "0845": {
+   "courier": "Oakbend",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 38.0
+  },
+  "0846": {
+   "courier": "Tallgrass",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -8,
+   "total": 26.0
+  },
+  "0847": {
+   "courier": "Oakbend",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 48.75
+  },
+  "0848": {
+   "courier": "Oakbend",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 8.5
+  },
+  "0849": {
+   "courier": "Tallgrass",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 15.75
+  },
+  "0850": {
+   "courier": "Oakbend",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 44.75
+  },
+  "0851": {
+   "courier": "Oakbend",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 18,
+   "total": 37.0
+  },
+  "0852": {
+   "courier": "Tallgrass",
+   "day": "2026-11-17",
+   "due": 48.0,
+   "kind": "very late",
+   "late": 82,
+   "total": 48.0
+  },
+  "0853": {
+   "courier": "Tallgrass",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -8,
+   "total": 11.75
+  },
+  "0854": {
+   "courier": "Oakbend",
+   "day": "2026-11-17",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 15,
+   "total": 25.25
+  },
+  "0855": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 88,
+   "total": 24.5
+  },
+  "0856": {
+   "courier": "Tallgrass",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 27.0
+  },
+  "0857": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 34.5
+  },
+  "0858": {
+   "courier": "Tallgrass",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 19.5
+  },
+  "0859": {
+   "courier": "Tallgrass",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 45.25
+  },
+  "0860": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 17,
+   "total": 25.75
+  },
+  "0861": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 31.5
+  },
+  "0862": {
+   "courier": "Tallgrass",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 20.25
+  },
+  "0863": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 15,
+   "total": 23.25
+  },
+  "0864": {
+   "courier": "Tallgrass",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 14.75
+  },
+  "0865": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 14.0
+  },
+  "0866": {
+   "courier": "Tallgrass",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 36,
+   "total": 31.5
+  },
+  "0867": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 50.0
+  },
+  "0868": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 31.75
+  },
+  "0869": {
+   "courier": "Tallgrass",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 52.5
+  },
+  "0870": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 2,
+   "total": 28.5
+  },
+  "0871": {
+   "courier": "Tallgrass",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 25.75
+  },
+  "0872": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 52.5
+  },
+  "0873": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 15.0
+  },
+  "0874": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -10,
+   "total": 20.25
+  },
+  "0875": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 4.25
+  },
+  "0876": {
+   "courier": "Tallgrass",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 15.75
+  },
+  "0877": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 28.25,
+   "kind": "very late",
+   "late": 98,
+   "total": 28.25
+  },
+  "0878": {
+   "courier": "Tallgrass",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 25.75
+  },
+  "0879": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 12.25
+  },
+  "0880": {
+   "courier": "Tallgrass",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 33,
+   "total": 53.5
+  },
+  "0881": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -11,
+   "total": 15.25
+  },
+  "0882": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 20,
+   "total": 43.75
+  },
+  "0883": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 20.25
+  },
+  "0884": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 42.25
+  },
+  "0885": {
+   "courier": "Tallgrass",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 23.75
+  },
+  "0886": {
+   "courier": "Tallgrass",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 22,
+   "total": 6.75
+  },
+  "0887": {
+   "courier": "Oakbend",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 33,
+   "total": 23.75
+  },
+  "0888": {
+   "courier": "Tallgrass",
+   "day": "2026-11-18",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 24,
+   "total": 19.25
+  },
+  "0889": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 11.0
+  },
+  "0890": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 29.0
+  },
+  "0891": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 11.75,
+   "kind": "very late",
+   "late": 94,
+   "total": 11.75
+  },
+  "0892": {
+   "courier": "Oakbend",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 53.5
+  },
+  "0893": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 15,
+   "total": 53.75
+  },
+  "0894": {
+   "courier": "Oakbend",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -8,
+   "total": 31.25
+  },
+  "0895": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 38.0,
+   "kind": "very late",
+   "late": 70,
+   "total": 38.0
+  },
+  "0896": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 20.25
+  },
+  "0897": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 23,
+   "total": 32.0
+  },
+  "0898": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 33.0
+  },
+  "0899": {
+   "courier": "Oakbend",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 59.5
+  },
+  "0900": {
+   "courier": "Oakbend",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "no time",
+   "late": null,
+   "total": 15.75
+  },
+  "0901": {
+   "courier": "Oakbend",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "staff",
+   "late": -8,
+   "total": 43.0
+  },
+  "0902": {
+   "courier": "Oakbend",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 21.5
+  },
+  "0903": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 20,
+   "total": 55.75
+  },
+  "0904": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 23,
+   "total": 23.75
+  },
+  "0905": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 40.75
+  },
+  "0906": {
+   "courier": "Oakbend",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 32.25
+  },
+  "0907": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 30.25
+  },
+  "0908": {
+   "courier": "Oakbend",
+   "day": "2026-11-19",
+   "due": 20.25,
+   "kind": "very late",
+   "late": 54,
+   "total": 20.25
+  },
+  "0909": {
+   "courier": "Oakbend",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -8,
+   "total": 34.25
+  },
+  "0910": {
+   "courier": "Oakbend",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 19.25
+  },
+  "0911": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 22.0
+  },
+  "0912": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": -8,
+   "total": 49.0
+  },
+  "0913": {
+   "courier": "Oakbend",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 20,
+   "total": 31.0
+  },
+  "0914": {
+   "courier": "Oakbend",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 20.75
+  },
+  "0915": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 36,
+   "total": 46.0
+  },
+  "0916": {
+   "courier": "Oakbend",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 48.0
+  },
+  "0917": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 32.5
+  },
+  "0918": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 15.0
+  },
+  "0919": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 32.25
+  },
+  "0920": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 38.5
+  },
+  "0921": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 31.25
+  },
+  "0922": {
+   "courier": "Oakbend",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -5,
+   "total": 23.75
+  },
+  "0923": {
+   "courier": "Oakbend",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 39.75
+  },
+  "0924": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 17.25
+  },
+  "0925": {
+   "courier": "Tallgrass",
+   "day": "2026-11-19",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 24,
+   "total": 21.5
+  },
+  "0926": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 28.0
+  },
+  "0927": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 45.0
+  },
+  "0928": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 38.25
+  },
+  "0929": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -3,
+   "total": 29.5
+  },
+  "0930": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 21.0
+  },
+  "0931": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 16.75
+  },
+  "0932": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 43.75
+  },
+  "0933": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 7.25
+  },
+  "0934": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 25,
+   "total": 26.75
+  },
+  "0935": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 6.75
+  },
+  "0936": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 40,
+   "total": 32.5
+  },
+  "0937": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 4,
+   "total": 30.75
+  },
+  "0938": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 37.5
+  },
+  "0939": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 25.0
+  },
+  "0940": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "already refunded",
+   "late": 82,
+   "total": 41.75
+  },
+  "0941": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 10,
+   "total": 22.25
+  },
+  "0942": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 26.25
+  },
+  "0943": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 27.5
+  },
+  "0944": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 21.25
+  },
+  "0945": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 43.25
+  },
+  "0946": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 41,
+   "total": 48.5
+  },
+  "0947": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 39.5
+  },
+  "0948": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 42.0
+  },
+  "0949": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -9,
+   "total": 30.25
+  },
+  "0950": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 50.5
+  },
+  "0951": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 41,
+   "total": 51.0
+  },
+  "0952": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 41.0
+  },
+  "0953": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 26.25
+  },
+  "0954": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -5,
+   "total": 33.75
+  },
+  "0955": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 37,
+   "total": 19.75
+  },
+  "0956": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 29.5
+  },
+  "0957": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -6,
+   "total": 34.75
+  },
+  "0958": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -8,
+   "total": 37.75
+  },
+  "0959": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 14.75
+  },
+  "0960": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 26.75
+  },
+  "0961": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 32.75
+  },
+  "0962": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 48.25
+  },
+  "0963": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 40.25,
+   "kind": "very late",
+   "late": 98,
+   "total": 40.25
+  },
+  "0964": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 27.75
+  },
+  "0965": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 34.75
+  },
+  "0966": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 13,
+   "total": 31.5
+  },
+  "0967": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 9,
+   "total": 26.75
+  },
+  "0968": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 53.0
+  },
+  "0969": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 12.25
+  },
+  "0970": {
+   "courier": "Oakbend",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -6,
+   "total": 26.0
+  },
+  "0971": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 14.25
+  },
+  "0972": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 19,
+   "total": 31.0
+  },
+  "0973": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 19.75
+  },
+  "0974": {
+   "courier": "Tallgrass",
+   "day": "2026-11-20",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 6.5
+  },
+  "0975": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 19,
+   "total": 36.0
+  },
+  "0976": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 27.0,
+   "kind": "very late",
+   "late": 66,
+   "total": 27.0
+  },
+  "0977": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 12.25
+  },
+  "0978": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -4,
+   "total": 32.5
+  },
+  "0979": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 8.75
+  },
+  "0980": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -6,
+   "total": 27.0
+  },
+  "0981": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 31.75
+  },
+  "0982": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 44.25
+  },
+  "0983": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -9,
+   "total": 41.25
+  },
+  "0984": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 48.25
+  },
+  "0985": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 67.0
+  },
+  "0986": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 32.25
+  },
+  "0987": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 19,
+   "total": 42.25
+  },
+  "0988": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 43.25
+  },
+  "0989": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 18.5,
+   "kind": "very late",
+   "late": 55,
+   "total": 18.5
+  },
+  "0990": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 33.0
+  },
+  "0991": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 10,
+   "total": 9.5
+  },
+  "0992": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 33.0
+  },
+  "0993": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "no time",
+   "late": null,
+   "total": 36.5
+  },
+  "0994": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 21,
+   "total": 21.0
+  },
+  "0995": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 22,
+   "total": 34.0
+  },
+  "0996": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 49.25
+  },
+  "0997": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 18.0
+  },
+  "0998": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 29.0
+  },
+  "0999": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 22.75
+  },
+  "1000": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "already refunded",
+   "late": 52,
+   "total": 27.5
+  },
+  "1001": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 38.0
+  },
+  "1002": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 33.75
+  },
+  "1003": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 34.0
+  },
+  "1004": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 18,
+   "total": 53.5
+  },
+  "1005": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 30.0
+  },
+  "1006": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 20.75
+  },
+  "1007": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 67.0,
+   "kind": "very late",
+   "late": 110,
+   "total": 67.0
+  },
+  "1008": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 1,
+   "total": 50.75
+  },
+  "1009": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 11.75
+  },
+  "1010": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 48.25
+  },
+  "1011": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 12,
+   "total": 35.75
+  },
+  "1012": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 16,
+   "total": 45.75
+  },
+  "1013": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 47.75
+  },
+  "1014": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 7.25
+  },
+  "1015": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 99,
+   "total": 38.5
+  },
+  "1016": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 33,
+   "total": 42.5
+  },
+  "1017": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 14,
+   "total": 23.25
+  },
+  "1018": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 37.75
+  },
+  "1019": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 19,
+   "total": 25.25
+  },
+  "1020": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 4.25
+  },
+  "1021": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 15,
+   "total": 35.5
+  },
+  "1022": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 44.0
+  },
+  "1023": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 6,
+   "total": 28.0
+  },
+  "1024": {
+   "courier": "Oakbend",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 9,
+   "total": 27.0
+  },
+  "1025": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 29.0
+  },
+  "1026": {
+   "courier": "Tallgrass",
+   "day": "2026-11-21",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 47.25
+  },
+  "1027": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 15,
+   "total": 20.75
+  },
+  "1028": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 20,
+   "total": 58.0
+  },
+  "1029": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 24.0,
+   "kind": "very late",
+   "late": 107,
+   "total": 24.0
+  },
+  "1030": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 19,
+   "total": 33.75
+  },
+  "1031": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 21,
+   "total": 34.75
+  },
+  "1032": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": -4,
+   "total": 11.5
+  },
+  "1033": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -5,
+   "total": 61.0
+  },
+  "1034": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 11,
+   "total": 43.0
+  },
+  "1035": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 41.25
+  },
+  "1036": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "scanned twice",
+   "late": 19,
+   "total": 17.25
+  },
+  "1037": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 17,
+   "total": 43.5
+  },
+  "1038": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "no time",
+   "late": null,
+   "total": 33.75
+  },
+  "1039": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "already refunded",
+   "late": 58,
+   "total": 19.0
+  },
+  "1040": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 34,
+   "total": 31.0
+  },
+  "1041": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 16.0
+  },
+  "1042": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 29.5
+  },
+  "1043": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 20,
+   "total": 46.75
+  },
+  "1044": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 16.5
+  },
+  "1045": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 0,
+   "total": 49.75
+  },
+  "1046": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 15.0
+  },
+  "1047": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -11,
+   "total": 20.0
+  },
+  "1048": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 2,
+   "total": 19.5
+  },
+  "1049": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 47.0,
+   "kind": "late and scanned twice",
+   "late": 73,
+   "total": 47.0
+  },
+  "1050": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 44.0
+  },
+  "1051": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "staff",
+   "late": 8,
+   "total": 53.25
+  },
+  "1052": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "no time",
+   "late": null,
+   "total": 37.0
+  },
+  "1053": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "between the rules",
+   "late": 40,
+   "total": 26.5
+  },
+  "1054": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -9,
+   "total": 18.0
+  },
+  "1055": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -6,
+   "total": 25.0
+  },
+  "1056": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 41.75,
+   "kind": "very late",
+   "late": 93,
+   "total": 41.75
+  },
+  "1057": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 15,
+   "total": 42.5
+  },
+  "1058": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -7,
+   "total": 15.5
+  },
+  "1059": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 32.25
+  },
+  "1060": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 4,
+   "total": 27.75
+  },
+  "1061": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 21.25,
+   "kind": "very late",
+   "late": 113,
+   "total": 21.25
+  },
+  "1062": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 25.25
+  },
+  "1063": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 13,
+   "total": 35.0
+  },
+  "1064": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -9,
+   "total": 39.0
+  },
+  "1065": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 7,
+   "total": 41.5
+  },
+  "1066": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 5,
+   "total": 40.0
+  },
+  "1067": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 8,
+   "total": 18.25
+  },
+  "1068": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -1,
+   "total": 41.75
+  },
+  "1069": {
+   "courier": "Tallgrass",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": -2,
+   "total": 29.75
+  },
+  "1070": {
+   "courier": "Oakbend",
+   "day": "2026-11-22",
+   "due": 0.0,
+   "kind": "plain",
+   "late": 3,
+   "total": 37.75
+  }
+ },
+ "orders_refunds": 79,
+ "orders_total": 2518.25,
+ "phones": [
+  "(312) 555-0100",
+  "(312) 555-0102",
+  "(312) 555-0103",
+  "(312) 555-0104",
+  "(312) 555-0105",
+  "(312) 555-0107",
+  "(312) 555-0112",
+  "(312) 555-0113",
+  "(312) 555-0117",
+  "(312) 555-0119",
+  "(312) 555-0122",
+  "(312) 555-0124",
+  "(312) 555-0126",
+  "(312) 555-0130",
+  "(312) 555-0131",
+  "(312) 555-0132",
+  "(312) 555-0136",
+  "(312) 555-0137",
+  "(312) 555-0138",
+  "(312) 555-0139",
+  "(312) 555-0142",
+  "(312) 555-0144",
+  "(312) 555-0145",
+  "(312) 555-0146",
+  "(312) 555-0147",
+  "(312) 555-0148",
+  "(312) 555-0149",
+  "(312) 555-0150",
+  "(312) 555-0151",
+  "(312) 555-0152",
+  "(312) 555-0154",
+  "(312) 555-0155",
+  "(312) 555-0157",
+  "(312) 555-0158",
+  "(312) 555-0159",
+  "(312) 555-0162",
+  "(312) 555-0163",
+  "(312) 555-0165",
+  "(312) 555-0166",
+  "(312) 555-0168",
+  "(312) 555-0171",
+  "(312) 555-0172",
+  "(312) 555-0176",
+  "(312) 555-0177",
+  "(312) 555-0178",
+  "(312) 555-0179",
+  "(312) 555-0182",
+  "(312) 555-0185",
+  "(312) 555-0186",
+  "(312) 555-0188",
+  "(312) 555-0191",
+  "(312) 555-0192",
+  "(312) 555-0193",
+  "(312) 555-0195",
+  "(312) 555-0196",
+  "(312) 555-0197",
+  "(312) 555-0198",
+  "(312) 555-0199",
+  "(630) 555-0104",
+  "(630) 555-0105",
+  "(630) 555-0106",
+  "(630) 555-0107",
+  "(630) 555-0110",
+  "(630) 555-0113",
+  "(630) 555-0114",
+  "(630) 555-0115",
+  "(630) 555-0116",
+  "(630) 555-0118",
+  "(630) 555-0120",
+  "(630) 555-0123",
+  "(630) 555-0124",
+  "(630) 555-0126",
+  "(630) 555-0128",
+  "(630) 555-0129",
+  "(630) 555-0131",
+  "(630) 555-0132",
+  "(630) 555-0134",
+  "(630) 555-0135",
+  "(630) 555-0137",
+  "(630) 555-0138",
+  "(630) 555-0139",
+  "(630) 555-0140",
+  "(630) 555-0141",
+  "(630) 555-0142",
+  "(630) 555-0146",
+  "(630) 555-0147",
+  "(630) 555-0149",
+  "(630) 555-0150",
+  "(630) 555-0156",
+  "(630) 555-0158",
+  "(630) 555-0159",
+  "(630) 555-0160",
+  "(630) 555-0161",
+  "(630) 555-0162",
+  "(630) 555-0164",
+  "(630) 555-0165",
+  "(630) 555-0166",
+  "(630) 555-0169",
+  "(630) 555-0170",
+  "(630) 555-0172",
+  "(630) 555-0174",
+  "(630) 555-0177",
+  "(630) 555-0179",
+  "(630) 555-0180",
+  "(630) 555-0181",
+  "(630) 555-0182",
+  "(630) 555-0183",
+  "(630) 555-0186",
+  "(630) 555-0187",
+  "(630) 555-0192",
+  "(630) 555-0193",
+  "(630) 555-0194",
+  "(630) 555-0195",
+  "(630) 555-0197",
+  "(630) 555-0199",
+  "(708) 555-0100",
+  "(708) 555-0101",
+  "(708) 555-0102",
+  "(708) 555-0103",
+  "(708) 555-0104",
+  "(708) 555-0110",
+  "(708) 555-0112",
+  "(708) 555-0113",
+  "(708) 555-0114",
+  "(708) 555-0118",
+  "(708) 555-0126",
+  "(708) 555-0127",
+  "(708) 555-0130",
+  "(708) 555-0131",
+  "(708) 555-0132",
+  "(708) 555-0133",
+  "(708) 555-0134",
+  "(708) 555-0138",
+  "(708) 555-0139",
+  "(708) 555-0140",
+  "(708) 555-0141",
+  "(708) 555-0142",
+  "(708) 555-0144",
+  "(708) 555-0145",
+  "(708) 555-0148",
+  "(708) 555-0150",
+  "(708) 555-0154",
+  "(708) 555-0158",
+  "(708) 555-0160",
+  "(708) 555-0161",
+  "(708) 555-0163",
+  "(708) 555-0164",
+  "(708) 555-0166",
+  "(708) 555-0167",
+  "(708) 555-0169",
+  "(708) 555-0170",
+  "(708) 555-0171",
+  "(708) 555-0173",
+  "(708) 555-0174",
+  "(708) 555-0175",
+  "(708) 555-0176",
+  "(708) 555-0177",
+  "(708) 555-0178",
+  "(708) 555-0180",
+  "(708) 555-0181",
+  "(708) 555-0182",
+  "(708) 555-0184",
+  "(708) 555-0185",
+  "(708) 555-0187",
+  "(708) 555-0191",
+  "(708) 555-0192",
+  "(708) 555-0194",
+  "(708) 555-0196",
+  "(708) 555-0197",
+  "(773) 555-0101",
+  "(773) 555-0102",
+  "(773) 555-0105",
+  "(773) 555-0106",
+  "(773) 555-0107",
+  "(773) 555-0108",
+  "(773) 555-0109",
+  "(773) 555-0110",
+  "(773) 555-0111",
+  "(773) 555-0112",
+  "(773) 555-0113",
+  "(773) 555-0114",
+  "(773) 555-0115",
+  "(773) 555-0116",
+  "(773) 555-0118",
+  "(773) 555-0119",
+  "(773) 555-0121",
+  "(773) 555-0122",
+  "(773) 555-0124",
+  "(773) 555-0127",
+  "(773) 555-0129",
+  "(773) 555-0130",
+  "(773) 555-0131",
+  "(773) 555-0133",
+  "(773) 555-0134",
+  "(773) 555-0136",
+  "(773) 555-0137",
+  "(773) 555-0139",
+  "(773) 555-0146",
+  "(773) 555-0147",
+  "(773) 555-0150",
+  "(773) 555-0152",
+  "(773) 555-0153",
+  "(773) 555-0154",
+  "(773) 555-0155",
+  "(773) 555-0157",
+  "(773) 555-0158",
+  "(773) 555-0160",
+  "(773) 555-0163",
+  "(773) 555-0164",
+  "(773) 555-0167",
+  "(773) 555-0168",
+  "(773) 555-0169",
+  "(773) 555-0170",
+  "(773) 555-0173",
+  "(773) 555-0175",
+  "(773) 555-0176",
+  "(773) 555-0177",
+  "(773) 555-0180",
+  "(773) 555-0183",
+  "(773) 555-0185",
+  "(773) 555-0186",
+  "(773) 555-0190",
+  "(773) 555-0191",
+  "(773) 555-0192",
+  "(773) 555-0196",
+  "(773) 555-0198",
+  "(773) 555-0199",
+  "(847) 555-0101",
+  "(847) 555-0102",
+  "(847) 555-0103",
+  "(847) 555-0106",
+  "(847) 555-0109",
+  "(847) 555-0111",
+  "(847) 555-0116",
+  "(847) 555-0118",
+  "(847) 555-0120",
+  "(847) 555-0121",
+  "(847) 555-0123",
+  "(847) 555-0124",
+  "(847) 555-0125",
+  "(847) 555-0127",
+  "(847) 555-0129",
+  "(847) 555-0130",
+  "(847) 555-0133",
+  "(847) 555-0134",
+  "(847) 555-0136",
+  "(847) 555-0137",
+  "(847) 555-0140",
+  "(847) 555-0142",
+  "(847) 555-0143",
+  "(847) 555-0144",
+  "(847) 555-0145",
+  "(847) 555-0149",
+  "(847) 555-0151",
+  "(847) 555-0153",
+  "(847) 555-0156",
+  "(847) 555-0158",
+  "(847) 555-0162",
+  "(847) 555-0163",
+  "(847) 555-0164",
+  "(847) 555-0167",
+  "(847) 555-0168",
+  "(847) 555-0171",
+  "(847) 555-0172",
+  "(847) 555-0173",
+  "(847) 555-0174",
+  "(847) 555-0176",
+  "(847) 555-0177",
+  "(847) 555-0178",
+  "(847) 555-0179",
+  "(847) 555-0180",
+  "(847) 555-0183",
+  "(847) 555-0184",
+  "(847) 555-0185",
+  "(847) 555-0186",
+  "(847) 555-0189",
+  "(847) 555-0195",
+  "(847) 555-0197",
+  "(872) 555-0100",
+  "(872) 555-0101",
+  "(872) 555-0103",
+  "(872) 555-0106",
+  "(872) 555-0107",
+  "(872) 555-0109",
+  "(872) 555-0112",
+  "(872) 555-0114",
+  "(872) 555-0117",
+  "(872) 555-0118",
+  "(872) 555-0119",
+  "(872) 555-0122",
+  "(872) 555-0123",
+  "(872) 555-0124",
+  "(872) 555-0126",
+  "(872) 555-0127",
+  "(872) 555-0129",
+  "(872) 555-0134",
+  "(872) 555-0135",
+  "(872) 555-0136",
+  "(872) 555-0137",
+  "(872) 555-0141",
+  "(872) 555-0143",
+  "(872) 555-0145",
+  "(872) 555-0146",
+  "(872) 555-0148",
+  "(872) 555-0149",
+  "(872) 555-0155",
+  "(872) 555-0156",
+  "(872) 555-0157",
+  "(872) 555-0158",
+  "(872) 555-0159",
+  "(872) 555-0161",
+  "(872) 555-0163",
+  "(872) 555-0164",
+  "(872) 555-0165",
+  "(872) 555-0169",
+  "(872) 555-0171",
+  "(872) 555-0174",
+  "(872) 555-0175",
+  "(872) 555-0176",
+  "(872) 555-0177",
+  "(872) 555-0178",
+  "(872) 555-0179",
+  "(872) 555-0180",
+  "(872) 555-0181",
+  "(872) 555-0189",
+  "(872) 555-0191",
+  "(872) 555-0192",
+  "(872) 555-0194",
+  "(872) 555-0196"
+ ]
+}
