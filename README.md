@@ -4,7 +4,7 @@ A practice take-home for a forward deployed engineer (FDE) interview. A customer
 
 The customer is Kettlewick, a made-up shop in Chicago that delivers hot suppers. If your supper is late, it's free. They're three weeks behind on working out who gets their money back, and the owner, Dana, wants an app for it by Friday.
 
-Video: Forward Deployed Engineer Interview: Can You Solve This Customer's Problem? (The Coderlog, YouTube)
+Video: [Forward Deployed Engineer Interview: Can You Solve This Customer's Problem?](https://youtu.be/5H7BJ4oDXhk) (The Coderlog, YouTube)
 
 **The video gives away most of the answers.** If you haven't seen it, do the test first. `answers/`, `kit/` and `next-monday/` give them away too.
 
